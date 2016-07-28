@@ -15,13 +15,17 @@
   * [A.B.C.D.E] : C = Signal (Yellow from Xiaomi) / E = (-) (Black from Xiaomi)  
   * Channel 1 = PIN 1 : Down / 2 : Down / 3 : Down / 4 : Down 
 
-**App settings**
+**App settings**  
+
+SMI Grabber Dev only working on Windows  
+- Driver : [Easycap-by-VkJose.zip](https://visser.io/wp-content/uploads/2015/06/Easycap-by-VkJose.zip) (Win8_64)
 
 
 **References**
 
-- Images :
+1. Images :
   * ![](http://forum.flitetest.com/attachment.php?attachmentid=25937&stc=1&thumb=1&d=1403924673)
 
-- Links :
-  * RX/TX Switches inverted : http://forum.flitetest.com/showthread.php?9704-RC305-and-T351-Problems
+2. Links :
+  * RX/TX Switches inverted : http://forum.flitetest.com/showthread.php?9704-RC305-and-T351-Problems  
+  * Easycap driver : https://visser.io/2015/06/easycap-drivers-for-windows-8-1/
