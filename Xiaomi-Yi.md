@@ -4,14 +4,17 @@
 
 **Wiring**
 
-1. :  
-  * 
+1. Micro USB to 5V & AVOUT :  
+  * Micro USB : Xiaomi Yi  
+  * [Red.Black] : DC 5V Input (Red = 5V Input, Black = (-))  
+  * [Yellow.Black] : FPV Transceiver (Yellow = Signal, Black = (-))  
 
 **Scripts**  
 
 SuperView Script  
 - Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2) 
 - AutoRec 10s : [AutoRec 10s Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/AutoRec_10s) 
+- SuperView + AutoRec 10s : [SuV_10s]() 
 
 
 **References**
@@ -25,5 +28,4 @@ SuperView Script
 - - - - -
 ***Not Ready***  
 
-(Fake Easycap, need a UTV007 or SKT116)  
-  * Easycap Streaming : http://autodroid.mybb.us/viewtopic.php?id=21  
+(Photogrammetry Lens Correction)  
