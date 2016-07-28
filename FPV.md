@@ -2,7 +2,7 @@
 
 ###Setup for Xiaomi Yi FPV with EasyCap
 
-*Wiring*
+**Wiring**
 
 1. Receiver :  
   * Input = 12V DC / (-)--(o--(+)  
@@ -14,5 +14,5 @@
   * [1.2] : Power = [+.-]  
   * [A.B.C.D.E] : C = Signal (Yellow from Xiaomi) / E = - (Black from Xiaomi)  
 
-*App settings*
+**App settings**
 
