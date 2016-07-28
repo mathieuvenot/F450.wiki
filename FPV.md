@@ -30,6 +30,10 @@ SMI Grabber Dev (Somagic EasyCap SM-USB 007) only working on Windows
   * RX/TX Switches inverted : http://forum.flitetest.com/showthread.php?9704-RC305-and-T351-Problems  
   * Easycap driver : https://visser.io/2015/06/easycap-drivers-for-windows-8-1/  
   
-    * Easycap Streaming : http://autodroid.mybb.us/viewtopic.php?id=21  
-    * Tower Custom Video : https://github.com/DroidPlanner/Tower/wiki/Custom-video-stream
-    * Tower UVC : https://github.com/DroidPlanner/Tower/wiki/Uvc-video-stream  
+- - - - -
+***Not Ready***  
+
+(Fake Easycap, need a UTV007 or SKT116)  
+  * Easycap Streaming : http://autodroid.mybb.us/viewtopic.php?id=21  
+  * Tower Custom Video : https://github.com/DroidPlanner/Tower/wiki/Custom-video-stream
+  * Tower UVC : https://github.com/DroidPlanner/Tower/wiki/Uvc-video-stream  
