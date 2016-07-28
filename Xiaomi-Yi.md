@@ -4,10 +4,10 @@
 
 **Wiring**
 
-1. Micro USB to 5V & AVOUT :  
+1. Micro USB to +5V & AV OUT :  
   * Micro USB : Xiaomi Yi  
-  * [Red.Black] : DC 5V Input (Red = 5V Input, Black = (-))  
-  * [Yellow.Black] : FPV Transceiver (Yellow = Signal, Black = (-))  
+  * [Red.Black] : DC +5V Input (Red = +5V Input, Black = GND)  
+  * [Yellow.Black] : FPV Transceiver (Yellow = Signal, Black = GND)  
 
 **Scripts**  
 
@@ -29,4 +29,4 @@ SuperView Script
 ***Not Ready***  
 
 (Photogrammetry Lens Correction)  
-(Power Xiaomi Yi from 5V wire with UBEC)
+(Power Xiaomi Yi from +5V wire with UBEC)
