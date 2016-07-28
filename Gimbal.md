@@ -21,6 +21,7 @@
 
 1. Images :
   * ![](https://github.com/mathieuvenot/F450/blob/master/Gimbal/XiaomiPIDs.png?raw=true)  
+  * ![](https://github.com/mathieuvenot/F450/blob/master/Gimbal/AlexMos_Wiring.jpg?raw=true)  
 
 2. Links :  
   * Eachine Light-2D Xiaomi Yi : http://wiki.thesystemwerks.com:8080/xwiki/bin/view/Multirotors/Eachine+Light+2D  
