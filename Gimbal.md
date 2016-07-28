@@ -20,10 +20,10 @@
 **References**
 
 1. Images :
-  * ![](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/AVOUT.jpg?raw=true)  
+  * ![](https://github.com/mathieuvenot/F450/blob/master/Gimbal/XiaomiPIDs.png?raw=true)  
 
 2. Links :  
-  * SuperView Script : http://fpvlab.com/forums/showthread.php?45118-Xiaomi-Yi-SuperView-Mod-(-more!)  
+  * Eachine Light-2D Xiaomi Yi : http://wiki.thesystemwerks.com:8080/xwiki/bin/view/Multirotors/Eachine+Light+2D  
   
 - - - - -
 ***Not Ready***  
