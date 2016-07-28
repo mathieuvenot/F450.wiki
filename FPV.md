@@ -5,14 +5,14 @@
 **Wiring**
 
 1. Receiver :  
-  * Input = 12V DC / (-)--(o--(+)  
-  * Power supply adapter 220V : Slider = 12V / T.I.P = (-)  
-    * For Car 12V, use always Futaba plug, Power supply Input = (-)--(o--(+)  
+  * Input = +12V DC / (-)--(o--(+)  
+  * Power supply adapter +220V : Slider = +12V / T.I.P = (-)  
+    * For Car +12V, use always Futaba plug, Power supply Input = (-)--(o--(+)  
   * Channel 1 = PIN 1 Up . 2 Up . 3 Up . 4 Up
 
 2. Transceiver : [1.2][A.B.C.D.E]  
-  * [1.2] : Power = [(+).(-)]  
-  * [A.B.C.D.E] : C = Signal (Yellow from Xiaomi) / E = (-) (Black from Xiaomi)  
+  * [1.2] : Power = [(+12V).(GND)]  
+  * [A.B.C.D.E] : C = Signal (Yellow from Xiaomi) / E = GND (Black from Xiaomi)  
   * Channel 1 = PIN 1 Down . 2 Down . 3 Down . 4 Down 
 
 **App settings**  
@@ -21,7 +21,7 @@ SMI Grabber Dev (Somagic EasyCap SM-USB 007) only working on Windows
 - Driver : [Easycap-by-VkJose.zip](https://github.com/mathieuvenot/F450/blob/master/FPV/Easycap-by-VkJose.zip) (Win8_64) 
  
 Xiaomi Yi Settings  
-- Activate "AVOUT"  
+- Activate "AV OUT"  
 
 Mobius ActionCam (Works out of the box)  
 
