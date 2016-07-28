@@ -17,6 +17,12 @@ SuperView Script
 - SuperView + AutoRec 10s : [SuV_10s]() 
 
 
+**Settings**
+
+App Main Settings :  
+- 
+
+
 **References**
 
 1. Images :
