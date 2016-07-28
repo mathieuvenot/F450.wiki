@@ -29,3 +29,4 @@ SuperView Script
 ***Not Ready***  
 
 (Photogrammetry Lens Correction)  
+(Power Xiaomi Yi from 5V wire with UBEC)
