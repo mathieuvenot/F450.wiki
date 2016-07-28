@@ -10,7 +10,7 @@
 **Scripts**  
 
 SuperView Script  
-- Waffle 8.2 : [](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2/WaffleV8.2) 
+- Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2/WaffleV8.2) 
 
 
 **References**
