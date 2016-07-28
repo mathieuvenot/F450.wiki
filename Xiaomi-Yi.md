@@ -20,9 +20,9 @@ SuperView Script
 **References**
 
 1. Images :
-  * ![](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/AVOUT.jpg?raw=true)
+  * ![](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/AVOUT.jpg?raw=true)  
 
-2. Links :
+2. Links :  
   * SuperView Script : http://fpvlab.com/forums/showthread.php?45118-Xiaomi-Yi-SuperView-Mod-(-more!)  
   
 - - - - -
