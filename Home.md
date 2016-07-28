@@ -2,7 +2,7 @@
 
 ###Index :
 
-- [[Home|Home]]  
+- [[Home|Home]]  (Index page and section descriptions)
 
 - [[3D Print|3D-Print]]  
 
@@ -13,3 +13,6 @@
 - [[Gimbal|Gimbal]]  
 
 - [[Xiaomi Yi|Xiaomi-Yi]]  
+
+
+![](https://github.com/mathieuvenot/F450/blob/master/00_Pictures/F450HD.png?raw=true)
