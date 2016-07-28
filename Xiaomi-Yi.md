@@ -2,7 +2,7 @@
 
 ###Xiaomi Yi setup and custom scripts
 
-**Settings**
+**Wiring**
 
 1. :  
   * 
@@ -10,7 +10,8 @@
 **Scripts**  
 
 SuperView Script  
-- Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2/WaffleV8.2) 
+- Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2) 
+- AutoRec 10s : [AutoRec 10s Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/AutoRec_10s) 
 
 
 **References**
