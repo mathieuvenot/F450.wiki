@@ -4,8 +4,17 @@
 
 **Wiring**
 
-1. Micro USB to 5V & AVOUT :  
-  * Micro USB : Xiao
+1. PIN Roll & Pitch :  
+
+| Roll  | Pitch |
+| ------------- | ------------- |
+| Signal | ***Signal*** |
+| +5V | +5V |
+| GND| GND|
+| ------------- | ------------- |
+| Board | Board|  
+
+  * Connect only the Pitch Signal PIN to RC Receiver "AUX2"
 
 **Settings**
 
@@ -30,4 +39,4 @@
 - - - - -
 ***Not Ready***  
 
-(Photogrammetry Lens Correction)  
+()  
