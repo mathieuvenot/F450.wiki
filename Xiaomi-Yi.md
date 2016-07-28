@@ -19,8 +19,8 @@ SuperView Script
 
 **Settings**
 
-App Main Settings :  
-- 
+App Main Settings  
+- Output
 
 
 **References**
