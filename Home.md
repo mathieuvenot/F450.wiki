@@ -10,4 +10,6 @@
 
 - [[FPV|FPV]]  
 
+- [[Gimbal|Gimbal]]  
+
 - [[Xiaomi Yi|Xiaomi-Yi]]  
