@@ -6,4 +6,6 @@
 
 - [[Initial Setup|Initial-Setup]]
 
-- [[FPV|FPV]]
+- [[FPV|FPV]]  
+
+- - [[Xiaomi Yi|Xiaomi-Yi]]
