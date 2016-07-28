@@ -8,4 +8,4 @@
 
 - [[FPV|FPV]]  
 
-- - [[Xiaomi Yi|Xiaomi-Yi]]
+- [[Xiaomi Yi|Xiaomi-Yi]]
