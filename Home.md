@@ -2,10 +2,12 @@
 
 ###Index :
 
-- [[Home|Home]]
+- [[Home|Home]]  
 
-- [[Initial Setup|Initial-Setup]]
+- [[3D Print|3D-Print]]  
+
+- [[Initial Setup|Initial-Setup]]  
 
 - [[FPV|FPV]]  
 
-- [[Xiaomi Yi|Xiaomi-Yi]]
+- [[Xiaomi Yi|Xiaomi-Yi]]  
