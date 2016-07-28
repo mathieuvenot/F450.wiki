@@ -24,7 +24,7 @@ SMI Grabber Dev (Somagic EasyCap SM-USB 007) only working on Windows
 **References**
 
 1. Images :
-  * ![](http://forum.flitetest.com/attachment.php?attachmentid=25937&stc=1&thumb=1&d=1403924673)
+  * ![](https://github.com/mathieuvenot/F450/blob/master/FPV/FPV_Switch.jpg?raw=true)
 
 2. Links :
   * RX/TX Switches inverted : http://forum.flitetest.com/showthread.php?9704-RC305-and-T351-Problems  
