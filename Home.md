@@ -4,15 +4,15 @@
 
 - [[Home|Home]]  (Index page and section descriptions)
 
-- [[3D Print|3D-Print]]  
+- [[3D Print|3D-Print]]  (List of 3D printed files)
 
-- [[Initial Setup|Initial-Setup]]  
+- [[Initial Setup|Initial-Setup]]  (APM configuration and settings)
 
-- [[FPV|FPV]]  
+- [[FPV|FPV]]  (FPV setup with EasyCap)
 
-- [[Gimbal|Gimbal]]  
+- [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
 
-- [[Xiaomi Yi|Xiaomi-Yi]]  
+- [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)
 
 
 ![](https://github.com/mathieuvenot/F450/blob/master/00_Pictures/F450HD.png?raw=true)
