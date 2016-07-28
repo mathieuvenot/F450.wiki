@@ -25,6 +25,7 @@
 
 2. Links :  
   * Eachine Light-2D Xiaomi Yi : http://wiki.thesystemwerks.com:8080/xwiki/bin/view/Multirotors/Eachine+Light+2D  
+  * SimpleBGC 2.2b2 : http://www.basecamelectronics.com/downloads/8bit/
   
 - - - - -
 ***Not Ready***  
