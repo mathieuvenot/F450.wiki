@@ -35,11 +35,14 @@
 
 3. Calibration :
 
+
 **References**
 
 2. Links :
 
-  * Power Module Install : https://quadcopter-robotics.blogspot.fr/2015/09/apm-power-module-install.html
+  * Power Module Install : https://quadcopter-robotics.blogspot.fr/2015/09/apm-power-module-install.html  
+
+
 - - - - -
 ***Not Ready***  
 
