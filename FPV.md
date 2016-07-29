@@ -21,7 +21,7 @@ SMI Grabber Dev (Somagic EasyCap SM-USB 007) only working on Windows
 - Driver : [Easycap-by-VkJose.zip](https://github.com/mathieuvenot/F450/blob/master/FPV/Easycap-by-VkJose.zip) (Win8_64) 
  
 Xiaomi Yi Settings  
-- Activate "AV OUT"  
+- Activate "AV Output"  
 
 Mobius ActionCam (Works out of the box)  
 
