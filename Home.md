@@ -6,13 +6,13 @@
 
 - [[3D Print|3D-Print]]  (List of 3D print files)
 
-- [[APM|APM]]  (APM configuration and settings)
+- [[APM|APM]]  (APM configuration, calibration and settings)
 
 - [[FPV|FPV]]  (FPV setup with EasyCap)
 
 - [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
 
-- [[Telemetry & Power Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module settings)  
+- [[Telemetry & Power Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
 
 - [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
 
