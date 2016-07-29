@@ -12,6 +12,8 @@
 
 - [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
 
+- [[Telemetry & Power Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module settings)  
+
 - [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
 
 
