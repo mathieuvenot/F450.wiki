@@ -24,9 +24,9 @@
 -
 **Other Ressources**
 - - -
-* [[Data acquisition|Data-Acquisition]]  (Aerial Survey, Photogrammetry, Flight Logs)  
+* [[Data Acquisition|Data-Acquisition]]  (Aerial Survey, Photogrammetry, Flight Logs)  
 
-* [[Flight condition|Flight-Condition]]  (Aerial Maps, Weather)
+* [[Flight Condition|Flight-Condition]]  (Aerial Maps, Weather)
 
 -
 
