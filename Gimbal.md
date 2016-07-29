@@ -26,7 +26,8 @@
   * Xiaomi Yi BGC Profile : [XiaoMiYi_Current.profile](https://github.com/mathieuvenot/F450/blob/master/Gimbal/XiaoMiYi_Current.profile)  
 
 3. SimpleBGC main settings :  
-  * *Todo*
+  * Basic : See screenshot below  
+  * RC Settings : Roll = No Input, Roll = -25 / 25, Pitch = -45 / 90  
 
 **References**
 
