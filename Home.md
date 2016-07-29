@@ -4,7 +4,7 @@
 
 - [[Home|Home]]  (Index page and section descriptions)
 
-- [[3D Print|3D-Print]]  (List of 3D printed files)
+- [[3D Print|3D-Print]]  (List of 3D print files)
 
 - [[Initial Setup|Initial-Setup]]  (APM configuration and settings)
 
