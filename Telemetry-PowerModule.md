@@ -16,12 +16,20 @@
 2. Settings :  
 
   * See the image below for Mission Planner settings  
+
 ![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/Telemetry.png?raw=true)
 
 
 **3D Power Module**
 
-1. Wiring :
+1. Wiring :  
+  * Connect PowerModule to ADC
+    * PIN 3 (VCurrent) = PIN 12 (Battery Current)
+    * PIN 4 (Vbatt) = PIN 13 (Battery Volt)
+    * PIN 5 (GND) = GROUND  
+
+![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/APM%20Power%20module%20pinout.jpg?raw=true)
+![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/PowerModule%20ADC.jpg?raw=true)
 
 2. Settings :
 
