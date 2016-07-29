@@ -20,7 +20,7 @@ SuperView Script
 **Settings**
 
 App Main Settings  
-- *Todo*
+- Device settings : "Emergency Backup", Video Standard "NTSC", LED "Status Light Only", Auto Power Off "Never"
 
 
 **References**
