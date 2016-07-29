@@ -12,7 +12,12 @@
 
 - [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
 
-- [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)
+- [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
+
+
+- - - - -  
+
+- [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals) 
 
 
 ![](https://github.com/mathieuvenot/F450/blob/master/00_Pictures/F450HD.png?raw=true)
