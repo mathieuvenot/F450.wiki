@@ -5,6 +5,7 @@
 **3DR Telemetry**
 
 1. Wiring :  
+
   * See the [Telemetry PDF](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/T%C3%A8l%C3%A8m%C3%A8trie%20CX20%20Open-Source.pdf) for Photo  
   
   | U | A | R | T | . |
@@ -22,6 +23,9 @@
 
 1. Wiring :
 
+2. Settings :
+
+3. Calibration :
 
 
 - - - - -
