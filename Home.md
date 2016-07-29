@@ -17,7 +17,7 @@
 
 - - - - -  
 
-- [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals) 
+- [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals) (PDF manuals for Mobius, APM and IMAX)
 
 
 ![](https://github.com/mathieuvenot/F450/blob/master/00_Pictures/F450HD.png?raw=true)
