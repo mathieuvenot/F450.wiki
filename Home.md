@@ -6,7 +6,7 @@
 
 - [[3D Print|3D-Print]]  (List of 3D print files)
 
-- [[Initial Setup|Initial-Setup]]  (APM configuration and settings)
+- [[APM|APM]]  (APM configuration and settings)
 
 - [[FPV|FPV]]  (FPV setup with EasyCap)
 
