@@ -28,8 +28,8 @@
     * PIN 4 (Vbatt) = PIN 13 (Battery Volt)
     * PIN 5 (GND) = GROUND  
 
-![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/APM%20Power%20module%20pinout.jpg?raw=true)
-![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/PowerModule%20ADC.jpg?raw=true)
+    ![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/APM%20Power%20module%20pinout.jpg?raw=true)
+    ![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/PowerModule%20ADC.jpg?raw=true)
 
 2. Settings :
 
