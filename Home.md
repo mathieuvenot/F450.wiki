@@ -6,17 +6,17 @@
 - - -
 * [[Home|Home]]  (Index page and section descriptions)
 
-* [[3D Print|3D-Print]]  (List of 3D print files)
+  * [[3D Print|3D-Print]]  (List of 3D print files)
 
-* [[APM|APM]]  (APM configuration, calibration and settings)
+  * [[APM|APM]]  (APM configuration, calibration and settings)
 
-* [[FPV|FPV]]  (FPV setup with EasyCap)
+  * [[FPV|FPV]]  (FPV setup with EasyCap)
 
-* [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
+  * [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
 
-* [[Telemetry & Power Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
+  * [[Telemetry & Power Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
 
-* [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
+  * [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
 
 -
   * [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals) (PDF manuals for Mobius, APM and IMAX)
