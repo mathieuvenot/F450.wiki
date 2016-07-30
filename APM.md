@@ -10,7 +10,7 @@
 **References**
 
 1. Images :
-  * ![](https://github.com/mathieuvenot/F450/blob/master/FPV/FPV_Switch.jpg?raw=true)
+  * ![]()
 
 2. Links :
   * Calibration & Wiring APM : http://drone-about.fr/2015/08/07/controleur-de-vol-apm-2-6-pour-multicoptere/#  
