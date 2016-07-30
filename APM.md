@@ -6,6 +6,14 @@
 
   * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Cablage-APM.jpg?raw=true)
 
+  * ![](https://github.com/mathieuvenot/F450/blob/master/APM/CX20_wiring.jpg?raw=true)
+
+  * ![](https://github.com/mathieuvenot/F450/blob/master/APM/APM_252_v50_pinouts.jpg?raw=true)
+
+  * ![](https://github.com/mathieuvenot/F450/blob/master/APM/CX20%20LED%20Ind%20Circuit.jpg?raw=true)
+
+  * ![](https://github.com/mathieuvenot/F450/blob/master/APM/a8329532-115-LED_pinout1.jpg?raw=true)
+
 
 ###Calibration
 
