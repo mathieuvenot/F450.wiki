@@ -19,12 +19,12 @@
 
 **Notes**
 
-  * Magnetic declination =
+  * Compass magnetic declination "COMPASS_DEC" =
     * +0°32' (Samois, Empty)  
     * +0°45' (Toucy Maison, Empty)  
-  * Offsets =
+  * Compass offsets "COMPASS_OFFSx" =
     * -39X -24Y -39Z (Toucy Maison, Empty)  
-  * Compassmot =
+  * Compassmot "COMPASS_MOT" =
     * 21% (Toucy Maison, Empty)  
 
 
