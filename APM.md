@@ -19,9 +19,13 @@
 
 **Notes**
 
-  * Magnetic declination = +0°32' (Samois, Empty) / +0°45' (Toucy Maison, Empty)  
-  * Offsets = -39X -24Y -39Z (Toucy Maison, Empty)  
-  * Compassmot = 21% (Toucy Maison, Empty)  
+  * Magnetic declination =
+    * +0°32' (Samois, Empty)  
+    * +0°45' (Toucy Maison, Empty)  
+  * Offsets =
+    * -39X -24Y -39Z (Toucy Maison, Empty)  
+  * Compassmot =
+    * 21% (Toucy Maison, Empty)  
 
 
 ###Settings
