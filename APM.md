@@ -19,6 +19,9 @@
 
 **Notes**
 
+  * PID (***To Test***) :
+    * P = 0.15, I = 0.1
+
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois, Empty)  
     * +0°45' (Toucy Maison, Empty)  
