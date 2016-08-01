@@ -19,9 +19,10 @@
 
 **Notes**
 
-  * PID (***To Test***) :
-    * P = 0.15 or P = 0.05, I = 0.1
+  * ***To Test*** :
+    * PID : P = 0.15 or P = 0.05, I = 0.1
     * https://airhigh.wordpress.com/2014/11/06/apm-parameter-settings-for-f450-quadcopter/
+    * WP_YAW_BEHAVIOR = 1
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois, Empty)  
