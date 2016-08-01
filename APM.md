@@ -17,7 +17,11 @@
 -
 ###Calibration
 
+**Notes**
 
+  * Magnetic declination = +0°32' (Samois) / +0°45' (Toucy)  
+  * Offsets = -39X -24Y -39Z (Toucy Maison)  
+  * Compassmot = 21% (Toucy Maison)  
 
 
 ###Settings
