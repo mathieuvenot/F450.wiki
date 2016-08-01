@@ -37,7 +37,7 @@
 
 3. Settings :
 
-  * "BATT_AMP_PERVOLT" = 23.0332 (After calibration flight without Gimbal and the 2700mAh battery)
+  * `BATT_AMP_PERVOLT` = 23.0332 (After calibration flight without Gimbal and the 2700mAh battery)
 
 
 **References**
