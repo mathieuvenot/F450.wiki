@@ -27,10 +27,10 @@
   * Compassmot `COMPASS_MOT` =
     * 21% (Toucy Maison, Empty)  
 
-
+-
 ###Settings
 
-
+-
 **References**
 
 1. Links :
