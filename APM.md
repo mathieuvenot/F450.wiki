@@ -86,6 +86,7 @@ You can type Exit and Help to navigate menu structure. Some other good tests are
   * ArduPilot FC Initial Setup : http://www.garagedrones.com/?p=76
   * CX20 ESC Calibration : http://www.multi-rotor-fans-club.com/viewtopic.php?f=40&t=17298
   * APM Settings for F450 : https://airhigh.wordpress.com/2014/11/06/apm-parameter-settings-for-f450-quadcopter/
+  * ArduCopter documentation : http://ardupilot.org/copter/index.html
   
 - - - - -
 ***Not Ready***  
