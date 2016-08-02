@@ -29,13 +29,14 @@ Pick the following order for calibration process.
   * Frame Type : X, default profile = 3DR-Quad-X4 RTF
 
     * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Frame.jpg?raw=true)
-  * Compass : Screenshot
+
+  * Compass :
 
     * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Compass.jpg?raw=true)
 
   * Radio : (Check "AUX2", not wiring from RX to APM, check for Gimbal Pitch auto-orient)
 
-  * Flight Modes : Screenshot
+  * Flight Modes :
 
     * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Modes.jpg?raw=true)
 
