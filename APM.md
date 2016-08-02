@@ -23,8 +23,28 @@
 
 **Setup**
 
+Pick this following order process.
+
   * Frame Type : X
-  * Compass : 
+  * Compass : Screenshot
+
+  * Radio : (Check "AUX2", not wiring from RX to APM, check for Gimbal Pitch auto-orient)
+  * Flight Modes : Screenshot
+
+  * Accelerometer : Do not perform the press the Calibrate Level button (only use Calibrate Accel button). It is important that the vehicle is kept still immediately after pressing the key for each step. The level position is the most important to get right as this will be the attitude that your controller considers level while flying.
+  * ESC :
+    - Démonter les hélices
+    - Débrancher le UBEC 5V qui alimente le RX
+    - Brancher un PC sur la prise micro-usb de l'APM
+    - Allumer la radio avec les gaz à 0, puis les mettre à fond
+    - Rebooter l'APM une 1ère fois (bouton Reset)
+    - Rebooter l'APM une 2ème fois (bouton Reset)
+    - Brancher une batterie --- 2 bips
+    - Remettre les gaz à 0 ---> bips d'initialisation habituels
+    - Monter les gaz progressivement à fond
+    - Redescendre les gaz progressivement à 0
+    - Donner des petits coups de gaz
+    - Débrancher la batterie puis le PC
 
 **Notes**
 
