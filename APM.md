@@ -23,7 +23,7 @@
 
 **Setup**
 
-Pick this following order process.
+Pick the following order for calibration process.
 
   * Frame Type : X
   * Compass : Screenshot
