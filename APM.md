@@ -73,6 +73,9 @@ You can type Exit and Help to navigate menu structure. Some other good tests are
 1. Links :
   * Calibration & Wiring APM : http://drone-about.fr/2015/08/07/controleur-de-vol-apm-2-6-pour-multicoptere/#  
   * CX20 Tutoriel : http://multi-rotor-fans-club.com/viewtopic.php?f=40&t=15057  
+  * Guide to build a F450 quadcopter : http://www.garagedrones.com/?p=9
+  * ArduPilot FC Initial Setup : http://www.garagedrones.com/?p=76
+  * CX20 ESC Calibration : http://www.multi-rotor-fans-club.com/viewtopic.php?f=40&t=17298
   
 - - - - -
 ***Not Ready***  
