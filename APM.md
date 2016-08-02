@@ -26,12 +26,13 @@
 
 Pick the following order for calibration process.
 
-  * Frame Type : X
+  * Frame Type : X, default profile = 3DR-Quad-X4 RTF
+    * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Frame.jpg?raw=true)
   * Compass : Screenshot
-
+    * ![])(https://github.com/mathieuvenot/F450/blob/master/APM/Compass.jpg?raw=true)
   * Radio : (Check "AUX2", not wiring from RX to APM, check for Gimbal Pitch auto-orient)
   * Flight Modes : Screenshot
-
+    * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Modes.jpg?raw=true)
   * Accelerometer : Do not perform the press the Calibrate Level button (only use Calibrate Accel button). It is important that the vehicle is kept still immediately after pressing the key for each step. The level position is the most important to get right as this will be the attitude that your controller considers level while flying.
   * ESC :
     - Démonter les hélices
