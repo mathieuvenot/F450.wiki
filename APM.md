@@ -17,6 +17,10 @@
 -
 ###Calibration
 
+**Firmware**
+
+  * CX20 Factory 3.1.2 Custom (for Telemetry) : [CX20_Factory_3.1.2_Custom.hex](https://github.com/mathieuvenot/F450/blob/master/APM/Firmware/cx20%20factory%203.1.2%20MissionPlanner.hex.zip)
+
 **Notes**
 
   * ***To Test*** :
