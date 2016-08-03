@@ -99,6 +99,8 @@ Pick the following order for calibration process.
     * Debrancher l'alim XT60 drone
     * Couper la RC
 
+![](https://github.com/mathieuvenot/F450/blob/master/APM/calibr10.jpg?raw=true)
+
 **Notes**
 
   * ***To Test*** :
