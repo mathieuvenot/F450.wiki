@@ -63,6 +63,19 @@ Pick the following order for calibration process.
     - Donner des petits coups de gaz
     - Débrancher la batterie puis le PC
 
+**Tarmac**
+
+  * RC : https://www.youtube.com/watch?v=icymlH0y9gI
+    * SWB (left) = 1 (down) & SWA (right) = 0 (up)
+    * AUX1 & AUX2 on center = 0
+    * Throttle on center = 50% (neutral)
+    * Launch calibration by keeping the Trim Forward Up (on the right of the On/Off button) and turn RC On
+    * Sticks calibration by turning them 3 rounds, starting up, and recenter them by up at the end
+    * AUX1 then AUX2 calibration by turning them on side to side then center (0)
+    * Finish calibration by switching SWB to 0 (up)
+
+  * Compass : https://www.youtube.com/watch?v=51GJJhqt8Bg
+
 **Notes**
 
   * ***To Test*** :
