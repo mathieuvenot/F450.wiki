@@ -75,6 +75,15 @@ Pick the following order for calibration process.
     * Finish calibration by switching SWB to 0 (up)
 
   * Compass : https://www.youtube.com/watch?v=51GJJhqt8Bg
+    * (3 à 5mn de vol en mode Manuel/Stabilize (SWB sur 0, SWA sur 0) = Auto calibration compas)
+    * SWB et SWA sur 0 (up)
+    * Brancher alim XT60 drone et RC en meme temps, avec Stick directionnel en bas à droite
+    * Relache le stick une fois que la LED gauche clignote Rouge et Orange
+    * 3 tours à plat (horizontal)
+    * 3 tours plan vertical
+    * Retour a l'horizontal puis repose à terre
+    * Debrancher l'alim XT60 drone
+    * Couper la RC
 
 **Notes**
 
