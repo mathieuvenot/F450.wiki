@@ -85,6 +85,20 @@ Pick the following order for calibration process.
     * Debrancher l'alim XT60 drone
     * Couper la RC
 
+  * Auto-Trim : https://www.youtube.com/watch?v=49BCD3Rej4k
+    * Quand changement de charge (modification du centre de gravité) ou Crash qui peut deregler les accelerometres
+    * Sans vent
+    * Verifier que tous les Trim soient centrés (bip long)
+    * SWB et SWA sur 0 (up)
+    * Brancher alim XT60 drone, puis la RC une fois que le drone est pret
+    * Stick des gaz en bas à droite, pour armement, mais attendre que la LED gauche clignote Rouge et Orange
+    * Decollage
+    * Faire un stationnaire jusqu'a que la LED gauche passe Rouge fixe
+    * Atterrissage
+    * Désarmement (stick des gaz en bas a gauche jusqu'a ce que la LED gauche clignote Rouge) pour enregistrer les parametres Auto-Trim
+    * Debrancher l'alim XT60 drone
+    * Couper la RC
+
 **Notes**
 
   * ***To Test*** :
