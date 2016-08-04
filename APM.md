@@ -104,7 +104,16 @@ Pick the following order for calibration process.
 -
 ###Settings
 
+**Failsafe**
+  * Low battery = 10.5
+  * Reserved mAh = 540
 
+**Angle Max**
+  * `ANGLE_MAX` = 2200 - 3000 (CX20 Default - Max) or 3500 - 4500 (F450 Default - Max)
+  * Applied to all modes except Loiter
+
+**Loiter**
+  * WPNav : Loiter Speed = 500 - 1000 (CX20 Default - Max)
 
 **Notes**
 
