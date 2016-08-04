@@ -18,6 +18,8 @@
 
   * [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
 
+  * [[Parts|Parts]]  (Hardware parts and pieces for crashes)  
+
 -
   * [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals) (PDF manuals for Mobius, APM and IMAX)
 
