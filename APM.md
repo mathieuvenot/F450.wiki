@@ -99,6 +99,20 @@ Pick the following order for calibration process.
     * Debrancher l'alim XT60 drone
     * Couper la RC
 
+  * Auto-Tune :
+    * Brancher Canal 8 (APM) sur AUX2 (RX)
+    * Sur MP, decocher "Lock Pitch and Roll values" dans Extended Tuning
+    * Assigner Ch8 = AutoTune
+    * Et "Write Params" pour sauvegarder
+    * AUX2 Off sur position (-) à gauche, On sur (+) à droite
+    * Toujours Off avant decollage
+    * Decollage
+    * Alt-Hold à 5 - 8 m du sol
+    * Activer Auto-Tune (AUX2 On (+) a droite)
+    * Le laisser faire, 2min environ, le ramener si derive
+    * On atterrit avec l'AutoTune sur On si on veut enregistrer les nouveaux PID, sinon on atterrit en Off pour revenir aux anciens
+    * Debrancher l'alim XT60 drone puis couper la RC
+
 ![](https://github.com/mathieuvenot/F450/blob/master/APM/calibr10.jpg?raw=true)
 
 -
@@ -119,6 +133,12 @@ Pick the following order for calibration process.
   * Panoramic : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 0 (m)
   * Traveling : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 5 | 20 (m)
   * Alt-Hold on axis of panoramic or circle circumference, then launch circle mode, throttle active
+
+**Land**
+  * `LAND_SPEED` = 50 | 65 (CX20 Default | Max) in Cm/s
+
+**Throttle**
+  * `THR_MID` = 500 | ? (CX20 Default | ?) in % of Throttle
 
 **Notes**
 
