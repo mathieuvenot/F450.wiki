@@ -113,6 +113,7 @@ Pick the following order for calibration process.
     * On atterrit avec l'AutoTune sur On si on veut enregistrer les nouveaux PID, sinon on atterrit en Off pour revenir aux anciens
     * Debrancher l'alim XT60 drone puis couper la RC
 
+
 ![](https://github.com/mathieuvenot/F450/blob/master/APM/calibr10.jpg?raw=true)
 
 -
