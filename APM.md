@@ -109,11 +109,16 @@ Pick the following order for calibration process.
   * Reserved mAh = 540
 
 **Angle Max**
-  * `ANGLE_MAX` = 2200 - 3000 (CX20 Default - Max) or 3500 - 4500 (F450 Default - Max)
+  * `ANGLE_MAX` = 2200 | 3000 (CX20 Default | Max) or 3500 | 4500 (F450 Default | Max)
   * Applied to all modes except Loiter
 
 **Loiter**
-  * WPNav : Loiter Speed = 500 - 1000 (CX20 Default - Max)
+  * WPNav : Loiter Speed = 500 | 1000 (CX20 Default | Max)
+
+**Circle**
+  * Panoramic : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 0 (m)
+  * Traveling : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 5 | 20 (m)
+  * Alt-Hold on axis of panoramic or circle circumference, then launch circle mode, throttle active
 
 **Notes**
 
