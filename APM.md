@@ -101,6 +101,11 @@ Pick the following order for calibration process.
 
 ![](https://github.com/mathieuvenot/F450/blob/master/APM/calibr10.jpg?raw=true)
 
+-
+###Settings
+
+
+
 **Notes**
 
   * ***To Test*** :
@@ -117,9 +122,6 @@ You can type Exit and Help to navigate menu structure. Some other good tests are
     * -39X -24Y -39Z (Toucy Maison, Empty)  
   * Compassmot `COMPASS_MOT` =
     * 21% (Toucy Maison, Empty)  
-
--
-###Settings
 
 -
 **References**
