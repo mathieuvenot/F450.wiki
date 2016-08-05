@@ -3,6 +3,7 @@
 ###APM
 
 * Telemetry Kit : http://www.ebay.fr/itm/3DR-Radio-Telemetry-Kit-433Mhz-Module-Open-source-for-APM-2-5-2-6-2-8-H-/381663535268?hash=item58dceb60a4:g:LVUAAOSwnNBXV~vv
+* GPS + Compass M8N : http://www.ebay.fr/itm/Ublox-NEO-6M-M8N-High-Precision-GPS-Module-Built-in-Compass-for-APM-Flight-RC-JS-/182163380358?var=&hash=item2a69c89886:m:mnOpbeNBXZrbg36xzVImhrA
 
 
 ###Battery
