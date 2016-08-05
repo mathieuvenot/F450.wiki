@@ -4,6 +4,7 @@
 
 * Telemetry Kit : http://www.ebay.fr/itm/3DR-Radio-Telemetry-Kit-433Mhz-Module-Open-source-for-APM-2-5-2-6-2-8-H-/381663535268?hash=item58dceb60a4:g:LVUAAOSwnNBXV~vv
 * GPS + Compass M8N : http://www.ebay.fr/itm/Ublox-NEO-6M-M8N-High-Precision-GPS-Module-Built-in-Compass-for-APM-Flight-RC-JS-/182163380358?var=&hash=item2a69c89886:m:mnOpbeNBXZrbg36xzVImhrA
+* FlySky FS i6 Radio RC : http://www.ebay.fr/itm/Flysky-FS-i6-AFHDS-2A-2-4GHz-6CH-Radio-System-Transmitter-FS-iA6-6CH-Receiver-FT-/121926675453?hash=item1c63656bfd:g:UoEAAOSwyjBW6anL
 
 
 ###Battery
