@@ -1,5 +1,9 @@
 #Parts
 
+###APM
+
+* Telemetry Kit : http://www.ebay.fr/itm/3DR-Radio-Telemetry-Kit-433Mhz-Module-Open-source-for-APM-2-5-2-6-2-8-H-/381663535268?hash=item58dceb60a4:g:LVUAAOSwnNBXV~vv
+
 ###Frame
 
 * Frame kit : http://www.ebay.fr/itm/262360480341?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
@@ -12,6 +16,7 @@
 
 * ESC SimonK 30A x1 : http://www.ebay.fr/itm/HP-SimonK-30A-ESC-Brushless-Speed-Controller-Regler-for-Multirotor-F450-F550-/161993560219?hash=item25b791909b:g:ZVsAAOSwQYZW1V~m
 * ESC SimonK 30A x4 : http://www.ebay.fr/itm/4x-HP-SimonK-30A-ESC-Brushless-Speed-Controller-BEC-2A-for-Quadcopter-F450-X525-/281782096494?hash=item419b85926e:g:S24AAOSw9N1V3BZa
+* Power Module : http://www.ebay.fr/itm/Supply-Power-Module-w-BEC-APM2-2-5-APM-Controller-Flight-ARDUPILOT-MEGA-APM2-6-/231665279487?hash=item35f053a1ff:g:16IAAOSw3ydV4CL4
 * UBEC 5V : http://www.ebay.fr/itm/122012180557?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 * XT60 JST male Splitter : http://www.ebay.fr/itm/XT60-Connector-JST-Plug-Adapter-Cable-for-DJI-Phantom-Quadcopter-Battery-Gimbal-/262326325084?hash=item3d13de0f5c:g:7cgAAOSwf-VWXEfQ
 * Battery Alarm : http://www.ebay.fr/itm/281680712814?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
