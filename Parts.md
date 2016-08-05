@@ -15,7 +15,9 @@
 ###Camera
 
 * Xiaomi Yi FPV & Power cable : http://www.ebay.fr/itm/FPV-USB-to-AV-Cable-Video-Output-TX-Cable-Line-For-Yi-Cam-XiaoMi-Yi-Sport-Camera-/222098521786?hash=item33b61a7eba:g:dtwAAOSw1DtXHx4H
-* 
+* Vibration dampening rubber x5 : http://www.ebay.fr/itm/5pcs-20mm-Dual-head-Vibration-Dampening-Rubber-Balls-DJI-Phantom-Gimbal-/151906267671?hash=item235e51b217:g:6MAAAOSwf-VWYvrn
+* Gimbal 2D : http://www.ebay.fr/itm/FPV-Quadcopter-2-2-Brushless-PTZ-Camera-Gimbal-Controller-for-DJI-Phantom-GoPro-/252420298606?hash=item3ac56c176e:g:WFAAAOSwF0NXLbrk
+* Gimbal 3D : http://www.ebay.fr/itm/HAKRC-Storm32-3-Axis-Brushless-Gimbal-Lightweight-Gopro3-Gopro4-FPV-Fittings-/231989288308?hash=item3603a39d74:g:3D4AAOSwzJ5Xa5KL
 
 
 ###Frame
