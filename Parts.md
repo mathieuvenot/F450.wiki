@@ -3,7 +3,8 @@
 ###Frame
 
 * Frame kit : http://www.ebay.fr/itm/262360480341?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
-* 
+* Gemfan 1045 Keyed x2 : http://www.ebay.fr/itm/Gemfan-1045-CW-CCW-Propeller-10-Props-for-DJI-Flamewheel-F450-F550-3D-Flight-/152001148507?hash=item2363f9765b:g:DcAAAOSwUuFW1qS1
+* Gemfan 1045 x8 : http://www.ebay.fr/itm/8pcs-4-pairs-GemFan-1045-CW-CCW-Propeller-Props-for-DJI-Flamewheel-F450-F550-/172213113763?hash=item2818b393a3:g:E9QAAOSw9k5XPn1K
 
 
 ###Power
