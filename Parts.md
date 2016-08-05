@@ -19,6 +19,8 @@
 * Vibration dampening rubber x5 : http://www.ebay.fr/itm/5pcs-20mm-Dual-head-Vibration-Dampening-Rubber-Balls-DJI-Phantom-Gimbal-/151906267671?hash=item235e51b217:g:6MAAAOSwf-VWYvrn
 * Gimbal 2D : http://www.ebay.fr/itm/FPV-Quadcopter-2-2-Brushless-PTZ-Camera-Gimbal-Controller-for-DJI-Phantom-GoPro-/252420298606?hash=item3ac56c176e:g:WFAAAOSwF0NXLbrk
 * Gimbal 3D : http://www.ebay.fr/itm/HAKRC-Storm32-3-Axis-Brushless-Gimbal-Lightweight-Gopro3-Gopro4-FPV-Fittings-/231989288308?hash=item3603a39d74:g:3D4AAOSwzJ5Xa5KL
+* Xiaomi Yi Dashcam : http://www.ebay.fr/itm/Xiaomi-Yi-Smart-Vehicule-Car-Traveling-Data-Recorder-Camera-Video-WIFI-Gris-X2X1-/121990175759?hash=item1c672e5c0f:g:mKUAAOSwH71XOsK1
+* Xiaomi Yi Classic : http://www.ebay.fr/itm/Xiaomi-Yi-WIFI-HD-Sports-Camera-16MP-1080P-Mini-Camcorder-DV-Bluetooth-Video-40M-/272212821611?hash=item3f6126066b:g:gkMAAOSwLmVXENDX
 
 
 ###Frame
