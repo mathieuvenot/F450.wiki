@@ -16,6 +16,6 @@ You can type Exit and Help to navigate menu structure. Some other good tests are
     * +0°32' (Samois, Empty)  
     * +0°45' (Toucy Maison, Empty)  
   * Compass offsets `COMPASS_OFFSx` =
-    * -39X -24Y -39Z (Toucy Maison, Empty)  
+    * -34X -15Y -69Z (Toucy Maison, Empty)  
   * Compassmot `COMPASS_MOT` =
     * 21% (Toucy Maison, Empty)  
