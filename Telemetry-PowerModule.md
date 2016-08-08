@@ -62,4 +62,4 @@ volt" : Amp / Volt = Valeur initiale x (valeur mesurée / valeur indiquée)
 - - - - -
 ***Not Ready***  
 
-(Power Module calibration with Gimbal, FPV and the 5200mAh battery)  
+()  
