@@ -1,6 +1,7 @@
 * [[Home|Home]]
   * [[3D Print|3D-Print]]
   * [[APM|APM]]
+    * [[Calibrated Parameters|Calibrated-Parameters]]
   * [[FPV|FPV]]
   * [[Gimbal|Gimbal]]
   * [[Telemetry & Power Module|Telemetry-PowerModule]]  
