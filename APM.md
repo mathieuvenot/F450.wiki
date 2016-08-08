@@ -158,6 +158,4 @@ Pick the following order for calibration process.
 - - - - -
 ***Not Ready***  
 
-(AutoTune PID)  
-(Wobble, Loiter, Drift on release stick)  
-(Yaw random problem in Loiter, Alt-Hold)
+()
