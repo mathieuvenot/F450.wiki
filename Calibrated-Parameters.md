@@ -11,6 +11,11 @@
 -
 **Notes**
 
+  * ***To Do*** :
+    * Compassmot
+    * Gimbal APM Control (RC8 as Input, RC8 as Motor Output 8)
+    * AutoTune (AltHold, Test with Tower and remove CH8 AutoTune in MP if Ok)
+
   * ***To Test*** :
     * PID : P = 0.15 or P = 0.05, I = 0.1
     * https://airhigh.wordpress.com/2014/11/06/apm-parameter-settings-for-f450-quadcopter/
