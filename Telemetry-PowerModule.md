@@ -35,6 +35,20 @@
 
   * See the [Power Module PDF](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/T%C3%A8l%C3%A8m%C3%A8trie%20CX20%20Open-Source.pdf) for Calibration steps
 
+  * Au préalable, mesurer la tension d'une batterie pleine, puis la brancher
+  * Dans Mission Planner, aller à l'écran "Battery Monitor" (optional hardware), et choisir les options :
+    - 4: Voltage and Current
+    - 0: Other
+    - 2: APM2.5+ - 3DR Power Module
+  * Dans la partie "Calibration", renseigner en "1.Mesured battery voltage" la valeur que l'on avait mesuré
+avant de brancher la lipo. Le programme calcule alors le coefficient "3.Voltage divider", et l'écrit dans la mémoire du contrôleur. On doit alors retrouver sa valeur mesurée en "2.Battery voltage"
+  * Renseigner ensuite la valeur en "6. Ampères par volt" = 23.0332 (F450 without gimbal and 2700mAh)
+  * Déconnecter MP, faire un vol avec la télémétrie et Tower, et noter à la fin du vol le nombre d'Ampères
+indiqués par Tower
+  * Recharger la batterie, et noter le nombre d'Ampères à la fin de la charge
+  * Revenir à l'écran "Battery Monitor" de Mission Planner, et renseigner la nouvelle valeur "6. Ampères par
+volt" : Amp / Volt = Valeur initiale x (valeur mesurée / valeur indiquée)
+
 3. Settings :
 
   * `BATT_AMP_PERVOLT` = 23.0332 (After calibration flight without Gimbal and the 2700mAh battery)
