@@ -33,8 +33,6 @@
 
 2. Calibration :
 
-  * See the [Power Module PDF](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/T%C3%A8l%C3%A8m%C3%A8trie%20CX20%20Open-Source.pdf) for Calibration steps
-
   * Au préalable, mesurer la tension d'une batterie pleine, puis la brancher
   * Dans Mission Planner, aller à l'écran "Battery Monitor" (optional hardware), et choisir les options :
     - 4: Voltage and Current
