@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * Compassmot
-    * Gimbal APM Control (RC8 as Input, RC8 as Motor Output 8)
+    * Gimbal APM Control (Test ROI, point camera target)
     * AutoTune (AltHold, Test with Tower and remove CH8 AutoTune in MP if Ok)
 
   * ***To Test*** :
