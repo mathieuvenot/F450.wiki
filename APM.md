@@ -66,7 +66,7 @@ Pick the following order for calibration process.
     - Débrancher la batterie puis le PC
 
   * Telemetry & Power Module :  
-    - See the [Telemetry & Power Module|Telemetry-PowerModule] Module page
+    - See the [[Telemetry & Power Module|Telemetry-PowerModule]] Module page
 
   * Compassmot :  
     - 
