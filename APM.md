@@ -65,6 +65,12 @@ Pick the following order for calibration process.
     - Donner des petits coups de gaz
     - Débrancher la batterie puis le PC
 
+  * Telemetry & Power Module :  
+    - See the [Telemetry & Power Module|Telemetry-PowerModule] Module page
+
+  * Compassmot :  
+    - 
+
 **Tarmac**
 
   * RC : https://www.youtube.com/watch?v=icymlH0y9gI
