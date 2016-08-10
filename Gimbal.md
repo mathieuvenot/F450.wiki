@@ -6,15 +6,16 @@
 
 1. PIN Roll & Pitch :  
 
-| Roll  | Pitch |
-| ------------- | ------------- |
-| Signal | ***Signal*** |
+| RC_Pitch  | RC_Roll | FC_Pitch | FC_Roll |
+| ------------- | ------------- | ------------- | ------------- |
+| ***Signal*** | Signal | ***Signal*** | ***Signal*** |
 | +5V | +5V |
 | GND| GND|
-| ------------- | ------------- |
-| Board | Board|  
+| ------------- | ------------- | ------------- | ------------- |
+| Board | Board| Board | Board|   
 
-  * Connect only the Pitch Signal PIN to RC Receiver "AUX2"
+  * Connect only the RC_Pitch Signal PIN to RX "AUX2" (Old version)
+  * Connect the RC_Pitch Signal PIN to RX "AUX2", FC_Pitch Signal PIN to APM Motor8 Signal, and FC_Roll Signal PIN to APM Motor7 Signal
 
 **Settings**
 
