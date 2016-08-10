@@ -27,7 +27,7 @@
 
 3. SimpleBGC main settings :  
   * Basic : See screenshot below  
-  * RC Settings : Roll = FC_ROLL (-30 / 30), Pitch = FC_PITCH (0 / 90)  
+  * RC Settings : Roll = No Input (-30 / 30), Pitch = EXT_PITCH (0 / 90)  
 
 **References**
 
@@ -42,4 +42,5 @@
 - - - - -
 ***Not Ready***  
 
-(Pitch orientation auto target to ROI from Tower)  
+(Pitch orientation auto target to ROI from Tower.  
+MP "Point Camera Here" don't work, but Servo command work if no Camera Gimbal settings.)  
