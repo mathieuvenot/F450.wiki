@@ -29,6 +29,11 @@
   * Basic : See screenshot below  
   * RC Settings : Roll = No Input (-30 / 30), Pitch = EXT_PITCH (0 / 90)  
 
+4. Mission Planner camera gimbal settings :  
+  * Go to MP, then Initial Setup, Optional Harware, Camera Gimbal
+  * Tilt = RC8, Servo limits = 1000 / 2000, Angle limits = 0 / 90, Input Ch = RC8 (if no AutoTune on Ch8)
+  * Roll = RC7, Servo limits = 1000 / 2000, Angle limits = -30 / 30, Input Ch = Disabled
+
 **References**
 
 1. Images :
