@@ -43,6 +43,8 @@
 2. Links :  
   * Eachine Light-2D Xiaomi Yi : http://wiki.thesystemwerks.com:8080/xwiki/bin/view/Multirotors/Eachine+Light+2D  
   * SimpleBGC 2.2b2 : http://www.basecamelectronics.com/downloads/8bit/
+  * Improve accuracy Basecam 8bit : https://www.youtube.com/watch?v=hii5YAncazc
+  * Controlling external devices : http://www.rcgroups.com/forums/showthread.php?t=2333925
   
 - - - - -
 ***Not Ready***  
