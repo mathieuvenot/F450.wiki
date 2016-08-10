@@ -19,6 +19,6 @@
     * +0°32' (Samois, Empty)  
     * +0°45' (Toucy Maison, Empty)  
   * Compass offsets `COMPASS_OFFSx` =
-    * -34X -15Y -69Z (Toucy Maison, Empty)  
+    * -34X -15Y -69Z (Toucy Maison, Gimbal)  //to update
   * Compassmot `COMPASS_MOT` =
-    * 21% (Toucy Maison, Empty)  
+    * 16% (Toucy Maison, Gimbal)  
