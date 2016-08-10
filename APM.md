@@ -33,6 +33,8 @@ Pick the following order for calibration process.
   * Compass :
 
     * ![](https://github.com/mathieuvenot/F450/blob/master/APM/Compass.jpg?raw=true)
+
+    * Offsets are considered acceptable provided their combined “length” is less than 600 (i.e. sqrt(offset_x^2+offset_y^2+offset_Z^2) < 600). The absolute value of each offset be less than 150 (i.e. -150 < offset < 150)
     
     * Safe distances for compass calibration :
       * 6” (15 cm) minimum: Metal rim glasses, pen/pencil, metal watch band, pocket knife, metal zipper/buttons, belt buckle, batteries, binoculars, cell phone, keys, camera, camcorder, survey nails, metal tape measure.
