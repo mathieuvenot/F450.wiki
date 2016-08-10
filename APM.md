@@ -67,8 +67,21 @@ Pick the following order for calibration process.
 
   * Telemetry & Power Module : See the [[Telemetry & Power Module|Telemetry-PowerModule]] Module page
 
-  * Compassmot :  
-    - 
+  * Compassmot :  https://www.youtube.com/watch?v=0vZoPZjqMI4
+    - Be sure to have a Power Module installed and calibrated (need current monitor)
+    - Disconnect your props, flip them over and rotate them one position around the frame
+    - Secure the copter
+    - Plug the XT60 battery on drone
+    - Turn the RC On and keep throttle at zero
+    - Connect your flight controller to your computer with the usb cable (don't work over Telemetry, cause Terminal work only over USB)
+    - open the Terminal screen, press the Connect APM
+    - At the prompt type `setup` and then `compassmot`
+    - If the PowerModule/Current monitor is enabled you should see “measuring compass vs CURRENT”
+    - You should hear your ESCs arming beep
+    - Raise the throttle slowly to between 50% ~ 75% (the props will spin!) for 5 ~ 10 seconds
+    - Quickly bring the throttle back down to zero
+    - press Enter to complete the calibration
+    - Check the % of interference displayed. If it is less than 30% then your compass interference is acceptable and you should see good Loiter, RTL and AUTO performance. If it is 31% ~ 60% then the interference is in the “grey zone” where it may be ok (some users are fine, some are not). If it is higher than 60% you should try moving your APM/PX further up and away from the sources of interference or consider purchasing an external compass (or GPS+compass module)
 
 **Tarmac**
 
