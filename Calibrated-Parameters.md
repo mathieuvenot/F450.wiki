@@ -18,8 +18,8 @@
     * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute)
 
   * Compass magnetic declination `COMPASS_DEC` =
-    * +0°32' (Samois, Empty)  
-    * +0°45' (Toucy Maison, Empty)  
+    * +0°32' (Samois)  
+    * +0°46' (Toucy Maison)  
   * Compass offsets `COMPASS_OFFSx` =
     * -34X -15Y -69Z (Toucy Maison, Gimbal)
     * - X - Y - Z (Toucy Voiture Champs, Gimbal)
