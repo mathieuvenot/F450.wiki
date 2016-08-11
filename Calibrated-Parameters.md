@@ -15,7 +15,7 @@
     * Xiaomi (Focus ?, Photogrammetry, Test without scripts and lens correction)
     * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
-    * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute)
+    * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute, Save profile to github)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
