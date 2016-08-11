@@ -12,13 +12,16 @@
 **Notes**
 
   * ***To Do*** :
-    * Gimbal APM Control (Test ROI, point camera target)
-    * AutoTune (AltHold, Test with Tower and remove CH8 AutoTune in MP if Ok)
+    * Xiaomi (Focus ?, Photogrammetry, Test without scripts and lens correction)
+    * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
+    * Compass (Mag quand Yaw rapide, ou changement de cap)
+    * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois, Empty)  
     * +0°45' (Toucy Maison, Empty)  
   * Compass offsets `COMPASS_OFFSx` =
-    * -34X -15Y -69Z (Toucy Maison, Gimbal)  //to update
+    * -34X -15Y -69Z (Toucy Maison, Gimbal)
+    * - X - Y - Z (Toucy Voiture Champs, Gimbal)
   * Compassmot `COMPASS_MOT` =
     * 16% (Toucy Maison, Gimbal)  
