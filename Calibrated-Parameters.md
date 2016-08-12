@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * LED (Compass calib and compassmot)
+    * LED (Compass calib and compassmot, compass calib to redo on site)
     * Xiaomi (Focus ?, Photogrammetry, Test without scripts or with sharpness script addition and lens correction)
     * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
