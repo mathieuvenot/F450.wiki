@@ -27,6 +27,9 @@
     * Extract Params will cause a .param file to be created along side the tlog. This file is tab separated and contains a full list of parameters (in the same order as they appear in the eeprom) along with their values during the flight.
     * Extract WPs will create one or more .txt files containing any missions uploaded to the APM/PX4. These files can be opened in the Mission Planner by switching to the Flight Plan screen, right-mouse-button clicking on the map and selecting “File Load/Save”, “Load WP File”.
 
+  * Graphing data from a flight
+    * Open the mission planner’s Flight Data screen, Click on the Telemetry Logs tab, Press the “Tlog > Kml or Graph” button, Press the “Graph Log” button
+
 
 **3D Power Module**
 
