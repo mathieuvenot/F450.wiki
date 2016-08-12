@@ -40,7 +40,6 @@
 * XT60 JST male Splitter : http://www.ebay.fr/itm/XT60-Connector-JST-Plug-Adapter-Cable-for-DJI-Phantom-Quadcopter-Battery-Gimbal-/262326325084?hash=item3d13de0f5c:g:7cgAAOSwf-VWXEfQ
 * Battery Alarm : http://www.ebay.fr/itm/281680712814?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT
 
-
 -
 #3D Print
 
