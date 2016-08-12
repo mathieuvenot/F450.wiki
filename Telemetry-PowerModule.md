@@ -19,6 +19,14 @@
 
   ![](https://github.com/mathieuvenot/F450/blob/master/Telemetry-PowerModule/Telemetry.png?raw=true)
 
+3. Tlogs :
+
+  * Extracting parameters and Waypoints
+    * Open the mission planner’s Flight Data screen, Click on the Telemetry Logs tab, Press the “Tlog > Kml or Graph” button
+    * Select “Extract Params” or “Extract WPs”
+    * Extract Params will cause a .param file to be created along side the tlog. This file is tab separated and contains a full list of parameters (in the same order as they appear in the eeprom) along with their values during the flight.
+    * Extract WPs will create one or more .txt files containing any missions uploaded to the APM/PX4. These files can be opened in the Mission Planner by switching to the Flight Plan screen, right-mouse-button clicking on the map and selecting “File Load/Save”, “Load WP File”.
+
 
 **3D Power Module**
 
