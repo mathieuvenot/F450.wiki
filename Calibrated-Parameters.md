@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * LED (Compass calib and compassmot, compass calib to redo on site)
-    * Xiaomi (Focus ?, Photogrammetry, Test without scripts or with sharpness script addition and lens correction)
+    * Xiaomi (Focus ?, Photogrammetry, Test without scripts or with sharpness script addition and lens correction, strips on video by props ?)
     * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
     * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute, Save profile to github)
