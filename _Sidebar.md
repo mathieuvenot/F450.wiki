@@ -1,5 +1,4 @@
 * [[Home|Home]]
-  * [[3D Print|3D-Print]]
   * [[APM|APM]]
     * [[Calibrated Parameters|Calibrated-Parameters]]
     * [[Diagnosis Maintenance|Diagnosis-Maintenance]]
