@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * LED (Fix new strips Red and Green to F450 frame, LEDx3 white or purple back frame)
+    * LED (Compass calib and compassmot)
     * Xiaomi (Focus ?, Photogrammetry, Test without scripts or with sharpness script addition and lens correction)
     * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
