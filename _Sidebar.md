@@ -2,9 +2,9 @@
   * [[APM|APM]]
     * [[Calibrated Parameters|Calibrated-Parameters]]
     * [[Diagnosis Maintenance|Diagnosis-Maintenance]]
+  * [[Telemetry Power-Module|Telemetry-PowerModule]]  
   * [[FPV|FPV]]
   * [[Gimbal|Gimbal]]
-  * [[Telemetry Power-Module|Telemetry-PowerModule]]  
   * [[Xiaomi Yi|Xiaomi-Yi]] 
   * [[Parts|Parts]]
 * [Manuals](https://github.com/mathieuvenot/F450/tree/master/01_Manuals)
