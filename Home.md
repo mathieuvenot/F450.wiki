@@ -6,9 +6,7 @@
 - - -
 * [[Home|Home]]  (Index page and section descriptions)
 
-  * [[3D Print|3D-Print]]  (List of 3D print files)
-
-  * [[APM|APM]]  (APM configuration, calibration and settings)
+ * [[APM|APM]]  (APM configuration, calibration and settings)
     * [[Calibrated Parameters|Calibrated-Parameters]] (Calibrated values for known world position)
     * [[Diagnosis Maintenance|Diagnosis-Maintenance]] (Diagnosing tlogs and maintenance parts)
 
