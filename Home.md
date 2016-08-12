@@ -10,7 +10,7 @@
 
   * [[APM|APM]]  (APM configuration, calibration and settings)
     * [[Calibrated Parameters|Calibrated-Parameters]] (Calibrated values for known world position)
-    * [[Diagnosing Maintenance|Diagnosing-Maintenance]] (Diagnosing tlogs and maintenance parts)
+    * [[Diagnosis Maintenance|Diagnosis-Maintenance]] (Diagnosing tlogs and maintenance parts)
 
   * [[FPV|FPV]]  (FPV setup with EasyCap)
 
