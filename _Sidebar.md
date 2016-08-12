@@ -2,7 +2,7 @@
   * [[3D Print|3D-Print]]
   * [[APM|APM]]
     * [[Calibrated Parameters|Calibrated-Parameters]]
-    * [[Diagnosing Maintenance|Diagnosing-Maintenance]]
+    * [[Diagnosis Maintenance|Diagnosis-Maintenance]]
   * [[FPV|FPV]]
   * [[Gimbal|Gimbal]]
   * [[Telemetry Power-Module|Telemetry-PowerModule]]  
