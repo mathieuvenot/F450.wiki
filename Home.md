@@ -10,11 +10,11 @@
     * [[Calibrated Parameters|Calibrated-Parameters]] (Calibrated values for known world position)
     * [[Diagnosis Maintenance|Diagnosis-Maintenance]] (Diagnosing tlogs and maintenance parts)
 
+  * [[Telemetry Power-Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
+
   * [[FPV|FPV]]  (FPV setup with EasyCap)
 
   * [[Gimbal|Gimbal]]  (Eachine Light-2D Gimbal setup with AlexMos and SimpleBGC)
-
-  * [[Telemetry Power-Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
 
   * [[Xiaomi Yi|Xiaomi-Yi]]  (Xiaomi Yi scripts and settings)  
 
