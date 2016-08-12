@@ -29,6 +29,7 @@
 
   * Graphing data from a flight
     * Open the mission planner’s Flight Data screen, Click on the Telemetry Logs tab, Press the “Tlog > Kml or Graph” button, Press the “Graph Log” button
+    * If you use the left mouse button the scale for the item will appear on the left of the graph. If you use the right mouse button it will appear on the right, Click the checkbox multiple times to cycle through all the possible colours, Change the zoom of the graph with your mouse’s middle wheel, by select an area of the graph with the left mouse button held down
 
 
 **3D Power Module**
