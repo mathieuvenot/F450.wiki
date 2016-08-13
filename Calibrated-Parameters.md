@@ -12,11 +12,11 @@
 **Notes**
 
   * ***To Do*** :
-    * LED (Compass calib and compassmot, compass calib to redo on site)
+    * LED (Compassmot)
     * Xiaomi (Focus ?, Photogrammetry, Test with sharpness script, strips on video by props ?)
-    * Gimbal (APM Control, Test ROI, point camera target, PID reponse un peu plus rapide quand AutoTune)
+    * Gimbal (APM Control, ROI Tower failed, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
-    * AutoTune (Tower don't work, Reponse trop violent couche le quad a la verticale et chute, ATC_ACCEL to test & RC_FEEL parameter to 0.25, Save profile to github)
+    * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse, ATC_ACCEL to test & RC_FEEL parameter to 0.25, Save profile to github, impossible lancer Autotune)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
