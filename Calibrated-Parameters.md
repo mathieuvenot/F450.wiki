@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Motors (Brulant a part un)
+    * Motors (Brulant a part un, check taille helices pour 3S)
     * LED (Compassmot)
     * Xiaomi (Focus too close, Jello, Photogrammetry, Test with sharpness script, strips on video by props ?)
     * Gimbal (APM Control, ROI Tower failed, PID reponse un peu plus rapide quand AutoTune)
