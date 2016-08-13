@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * LED (Compassmot)
-    * Xiaomi (Focus ?, Photogrammetry, Test with sharpness script, strips on video by props ?)
+    * Xiaomi (Focus too close, Jello, Photogrammetry, Test with sharpness script, strips on video by props ?)
     * Gimbal (APM Control, ROI Tower failed, PID reponse un peu plus rapide quand AutoTune)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse, ATC_ACCEL to test & RC_FEEL parameter to 0.25, Save profile to github, impossible lancer Autotune)
