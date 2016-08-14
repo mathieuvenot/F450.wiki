@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * Xiaomi (Photogrammetry, Hood lens cover)
-    * Gimbal (ROI test, Jello ? PID Power)
+    * Gimbal (ROI test, Jello ?)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, impossible lancer Autotune cause THR_MID ?, Loiter deconne wobble, PID defaults)
 
