@@ -11,10 +11,13 @@
 
 **Scripts**  
 
-SuperView Script  
+SuperView Script (*Outdated*)  
 - Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2) 
 - AutoRec 10s : [AutoRec 10s Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/AutoRec_10s) 
 - **SuperView (Day/35Mbps/Flat) + AutoRec 10s** : [SU-Day-35-Flat_10s](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SU-Day-35-Flat_10s) 
+
+XIMODE
+- 
 
 
 **Settings**
@@ -29,7 +32,9 @@ App Main Settings
   * ![](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/AVOUT.jpg?raw=true)  
 
 2. Links :  
-  * SuperView Script : http://fpvlab.com/forums/showthread.php?45118-Xiaomi-Yi-SuperView-Mod-(-more!)  
+  * SuperView Script : http://fpvlab.com/forums/showthread.php?45118-Xiaomi-Yi-SuperView-Mod-(-more!)
+  * XIMODE : https://xs-sol.com/ximode-xiaomi-yi-modes-superview-protune/
+    * Custom 1.2.13 firmware 35 mbps : https://dashcamtalk.com/forum/threads/xiaomi-yi-custom-firmware-with-lastest-revision.13557/   
   
 - - - - -
 ***Not Ready***  
