@@ -48,54 +48,54 @@
 
   * There are 5 failsafes that can be activated: Throttle Failsafe, GPS Failsafe, GCS Failsafe (ground station failsafe), Battery Failsafe and the Fence.
   * Look in the dataflash logs and filter the 1st column by “ERR”.
-1: Main (never used)
-2: Radio
-ECode 1: “Late Frame” which means the APM’s onboard ppm encoder did not provide an update for at least 2 seconds
-ECode 0: error resolved which means the ppm encoder started providing data again
-3: Compass
-ECode 1: the compass failed to initialise (likely a hardware issue)
-ECode 2: failure while trying to read a single value from the compass (probably a hardware issue)
-ECode 0: above errors resolved
-4: Optical flow
-Ecode 1: failed to initialise (likely a hardware issue)
-5: Throttle failsafe
-ECode 1: throttle dropped below FS_THR_VALUE meaning likely loss of contact between RX/TX
-ECode 0: above error resolve meaning RX/TX contact likely restored
-6: Battery failsafe
-ECode 1: battery voltage dropped below LOW_VOLT or total battery capacity used exceeded BATT_CAPACITY
-7: GPS failsafe
-ECode 1: GPS lock lost for at least 5 seconds
-ECode 0: GPS lock restored
-8: GCS (Ground station) failsafe
-ECode 1: updates from ground station joystick lost for at least 5 seconds
-ECode 0: updates from ground station restored
-9: Fence
-ECode 1: altitude fence breached
-ECode 2: circular fence breached
-ECode 3: both altitude and circular fences breached
-ECode 0: vehicle is back within the fences
-10: Flight Mode
-ECode 0 ~ 10: the vehicle was unable to enter the desired flight mode
-(0=Stabilize, 1=Acro, 2=AltHold, 3=Auto, 4=Guided, 5=Loiter, 6=RTL, 7=Circle, 8=Position, 9=Land, 10=OF_Loiter)
-11: GPS
-ECode 2: GPS Glitch
-ECode 0: GPS Glitch cleared
-12: Crash Check
-ECode 1: Crash detected
-13: Flip
-ECode 2: Flip abandoned (because of 2 second timeout)
-14: AutoTune
-ECode 2: Bad Gains (failed to determine proper gains)
-15: Parachute
-ECode 2: Too low to deploy parachute
-16: EKF/InertialNav Check
-ECode 2: Bad Variance
-ECode 0: Bad Variance cleared
-17: EKF/InertialNav Failsafe
-ECode 2: EKF Failsafe triggered
-18: Baro glitch
-ECode 2: Baro glitch
-ECode 0: Baro glitch cleared
+1: Main (never used)  
+2: Radio  
+ECode 1: “Late Frame” which means the APM’s onboard ppm encoder did not provide an update for at least 2 seconds  
+ECode 0: error resolved which means the ppm encoder started providing data again  
+3: Compass  
+ECode 1: the compass failed to initialise (likely a hardware issue)  
+ECode 2: failure while trying to read a single value from the compass (probably a hardware issue)  
+ECode 0: above errors resolved  
+4: Optical flow  
+Ecode 1: failed to initialise (likely a hardware issue)  
+5: Throttle failsafe  
+ECode 1: throttle dropped below FS_THR_VALUE meaning likely loss of contact between RX/TX  
+ECode 0: above error resolve meaning RX/TX contact likely restored  
+6: Battery failsafe  
+ECode 1: battery voltage dropped below LOW_VOLT or total battery capacity used exceeded BATT_CAPACITY  
+7: GPS failsafe  
+ECode 1: GPS lock lost for at least 5 seconds  
+ECode 0: GPS lock restored  
+8: GCS (Ground station) failsafe  
+ECode 1: updates from ground station joystick lost for at least 5 seconds  
+ECode 0: updates from ground station restored  
+9: Fence  
+ECode 1: altitude fence breached  
+ECode 2: circular fence breached  
+ECode 3: both altitude and circular fences breached  
+ECode 0: vehicle is back within the fences  
+10: Flight Mode  
+ECode 0 ~ 10: the vehicle was unable to enter the desired flight mode  
+(0=Stabilize, 1=Acro, 2=AltHold, 3=Auto, 4=Guided, 5=Loiter, 6=RTL, 7=Circle, 8=Position, 9=Land, 10=OF_Loiter)  
+11: GPS  
+ECode 2: GPS Glitch  
+ECode 0: GPS Glitch cleared  
+12: Crash Check  
+ECode 1: Crash detected  
+13: Flip  
+ECode 2: Flip abandoned (because of 2 second timeout)  
+14: AutoTune  
+ECode 2: Bad Gains (failed to determine proper gains)  
+15: Parachute  
+ECode 2: Too low to deploy parachute  
+16: EKF/InertialNav Check  
+ECode 2: Bad Variance  
+ECode 0: Bad Variance cleared  
+17: EKF/InertialNav Failsafe  
+ECode 2: EKF Failsafe triggered  
+18: Baro glitch  
+ECode 2: Baro glitch  
+ECode 0: Baro glitch cleared  
 
 
 
