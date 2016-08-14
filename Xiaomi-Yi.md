@@ -17,7 +17,9 @@ SuperView Script (*Outdated*)
 - **SuperView (Day/35Mbps/Flat) + AutoRec 10s** : [SU-Day-35-Flat_10s](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SU-Day-35-Flat_10s) 
 
 XIMODE
-- 
+- Download and install "Custom 1.2.13 firmware 35 mbps"
+- Download and install XIMODE
+- Download and install Telnet on android
 
 
 **Settings**
