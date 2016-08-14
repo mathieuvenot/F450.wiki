@@ -23,7 +23,7 @@
 
 2. Software setup :  
   * SimpleBGC : [SimpleBGC 2_2b2](https://github.com/mathieuvenot/F450/tree/master/Gimbal/SimpleBGC_GUI_2_2b2)
-  * Xiaomi Yi BGC & APM FC profile : [XiaomiYi-APM_2016-08-10.profile](https://github.com/mathieuvenot/F450/blob/master/Gimbal/XiaomiYi-APM_2016-08-10.profile)
+  * Xiaomi Yi BGC & APM FC profile : [XiaomiYi-APM_2016-08-10.profile](https://github.com/mathieuvenot/F450/blob/master/Gimbal/XiaomiYi-APM_2016-08-10.profile) (*To update*)
 
 3. SimpleBGC main settings :  
   * Basic : See screenshot below  
