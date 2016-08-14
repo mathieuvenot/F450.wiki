@@ -27,6 +27,9 @@
 App Main Settings  
 - Device settings : "Emergency Backup", Video Standard "NTSC", LED "Status Light Only", Auto Power Off "Never"
 
+XIMODE
+- Read_me for settings and how to use : [XIMODE_READ-Me](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/XIMODE_READ_ME.txt)
+
 
 **References**
 
