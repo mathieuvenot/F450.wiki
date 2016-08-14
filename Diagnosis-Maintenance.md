@@ -37,6 +37,13 @@
   * Graphing the GPS_RAW_IT group’s “eph” and “satellites_visible” values. An hdop value of 1.5 (displayed as 150) or lower is very good. Over 2.0 (i.e. 200) indicates a bad position value. The number of satellites falling below 9 is also bad. 
 
 
+**Power Problems**
+
+  * Graphing the Tlog’s VFR_HUD alt (the combined accelerometer + barometer altitude estimate) and Tlog’s GLOBAL_POSITION relative_alt.
+  * Changes in the board voltage can also be a sign of a power problem. Variations of 0.10 to 0.15 volts are normal. Beyond that could be a sign that other devices sharing the power source with the APM are causing ripples in the power supply.
+  * Board voltage graphing using Tlog HWSTATUS’s Vcc.
+
+
 
 ###Maintenance
 
