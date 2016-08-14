@@ -29,28 +29,21 @@ App Main Settings
 
 XIMODE
 - Read_me for settings and how to use : [XIMODE_READ-Me](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/XIMODE_READ_ME.txt)
-  1.	Click and hold the shutter button (top button to start filming etc.)
-  2.	Now start the camera with the front power button. (keep holding the shutter button)
-  3.	After the front LED has stopped blinking (reading process finished), the top small red LED near
-	the	shutter button should light up. (keep holding the shutter button)
-  4.	Now press within 6 seconds the front power button to choose the script.
-	Each time a "click/press" has been registered, the WIFI LED will light one time up (blue LED
-	on the side)
-	Press once 			-> XIMODE-AUTO			will be loaded
-	Press twice 		-> XIMODE-NORMAL 		will be loaded
-	Press three times 	-> XIMODE-NIGHT 		will be loaded
-	Press four times 	-> XIMODE-YITUNE 		will be loaded
-	Press five times 	-> XIMODE-SupYiView 	will be loaded
-	Press six times 	-> XIMODE-NIGHTLAPSE 	will be loaded
-	Press seven times 	-> XIMODE-CUSTOM 		will be loaded
-	Press eight times 	-> XIMODE-CUSTOM2 		will be loaded
-	
-	After the x-pressed times, NOW you can stop holding the shutter button.	
-  5.	The front LED starts to blink and the device will reboot.
-	Now wait about 10seconds, don't press any further buttons, the device will reboot, and load 
-	YOUR CHOSEN SCRIPT.
-  6.	The long beep indicates that the script has been loaded, and the amount of flashing times of
-	the front LED indicates which script has been loaded.
+  1.	Click and hold the shutter button (top button to start filming etc.)  
+  2.	Now start the camera with the front power button. (keep holding the shutter button)  
+  3.	After the front LED has stopped blinking (reading process finished), the top small red LED near the shutter button should light up. (keep holding the shutter button)  
+  4.	Now press within 6 seconds the front power button to choose the script. Each time a "click/press" has been registered, the WIFI LED will light one time up (blue LED on the side)  
+	XIMODE-AUTO (1)  
+	XIMODE-NORMAL (2)  
+	XIMODE-NIGHT (3)  
+	XIMODE-YITUNE (4)  
+	XIMODE-SupYiView (5)  
+	XIMODE-NIGHTLAPSE (6)  
+	XIMODE-YIMAC (7)  
+	XIMODE-CUSTOM2 (8)  
+	After the x-pressed times, NOW you can stop holding the shutter button.  
+  5.	The front LED starts to blink and the device will reboot. Now wait about 10seconds, don't press any further buttons, the device will reboot, and load YOUR CHOSEN SCRIPT.  
+  6.	The long beep indicates that the script has been loaded, and the amount of flashing times of the front LED indicates which script has been loaded.
 
 
 **References**
