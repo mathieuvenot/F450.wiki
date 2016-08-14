@@ -14,7 +14,7 @@
   * ***To Do*** :
     * Motors (Brulant a part un)
     * LED (Compassmot)
-    * Xiaomi (Focus too close, Photogrammetry, Test with sharpness script, strips on video by props ?)
+    * Xiaomi (Photogrammetry, Test with sharpness script, strips on video by props ?)
     * Gimbal (ROI test, Jello ?)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, ATC_ACCEL to test & RC_FEEL parameter to 0.25, Save profile to github, impossible lancer Autotune)
