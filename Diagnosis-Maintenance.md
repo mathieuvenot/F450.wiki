@@ -24,6 +24,19 @@
   * Tlog’s RAW_IMU xacc, yacc and zacc can also be used but their update is much slower (generally less than 10hz) than the dataflash log (50hz) so it becomes more difficult to see whether the changes in accelerometer values are due to the copter moving or are just vibrations.
 
 
+**Compass interference**
+
+  * Graphing the tlog’s mag_field (found under “CUSTOM”) and throttle (found under VFR_HUD).
+  * mag_field fluctuates when the throttle is raised but only moves around by about 10% ~ 20%.
+  * The length of the mag_field can be anywhere from 120 ~ 550 depending upon where in the world the vehicle is but it is normally around 330.
+  * Compass offsets should be between -150 ~ 150. These are found in the tlog’s SENSOR_OFFSET group as mag_ofs_x, mag_ofs_y, mag_ofs_z and in the dataflash’s COMPASS message as OfsX, OfsY, OfsZ. They can also be seen in the parameters as COMPASS_OFS_X, COMPASS_OFS_Y, COMPASS_OFS_Z.
+
+
+**GPS Glitch**
+
+  * 
+
+
 
 ###Maintenance
 
