@@ -34,6 +34,12 @@
   * Tilt = RC8, Servo limits = 1000 / 2000, Angle limits = 0 / 90, Input Ch = RC8 (if no AutoTune on Ch8)
   * Roll = RC7, Servo limits = 1000 / 2000, Angle limits = -30 / 30, Input Ch = Disabled
 
+5. Jello :
+  * Set camera at 60fps
+  * Balance propellers
+  * Upgrade The Gimbal Vibration Dampers
+  * Verifier serrage (vis, boulons, etc)
+
 **References**
 
 1. Images :
