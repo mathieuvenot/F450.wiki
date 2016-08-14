@@ -12,7 +12,6 @@
 **Notes**
 
   * ***To Do*** :
-    * Motors (Brulant a part un)
     * Xiaomi (Photogrammetry, Hood lens cover)
     * Gimbal (ROI test, Jello ? PID Power)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
