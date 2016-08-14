@@ -27,11 +27,11 @@
 
 3. SimpleBGC main settings :  
   * Basic : See screenshot below  
-  * RC Settings : Roll = No Input (-30 / 30), Pitch = EXT_PITCH (0 / 90)  
+  * RC Settings : Roll = EXT_ROLL (-30 / 30), Pitch = EXT_PITCH (0 / 90)  
 
 4. Mission Planner camera gimbal settings :  
   * Go to MP, then Initial Setup, Optional Hardware, Camera Gimbal
-  * Tilt = RC8, Servo limits = 1000 / 2000, Angle limits = 0 / 90, Input Ch = RC8 (if no AutoTune on Ch8)
+  * Tilt = RC8, Servo limits = 1000 / 2000, Angle limits = 0 / 90, Input Ch = Disabled
   * Roll = RC7, Servo limits = 1000 / 2000, Angle limits = -30 / 30, Input Ch = Disabled
 
 5. Jello :
