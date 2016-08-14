@@ -47,7 +47,7 @@
 **Unexpected ERRORS and Failsafes**
 
   * There are 5 failsafes that can be activated: Throttle Failsafe, GPS Failsafe, GCS Failsafe (ground station failsafe), Battery Failsafe and the Fence.
-  * Look in the dataflash logs and filter the 1st column by “ERR”.
+  * Look in the dataflash logs and filter the 1st column by “ERR”.  
 1: Main (never used)  
 2: Radio  
 ECode 1: “Late Frame” which means the APM’s onboard ppm encoder did not provide an update for at least 2 seconds  
