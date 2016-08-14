@@ -13,8 +13,8 @@
 
   * ***To Do*** :
     * Motors (Brulant a part un)
-    * Xiaomi (Photogrammetry, strips on video by props ?)
-    * Gimbal (ROI test, Jello ? PID/Power)
+    * Xiaomi (Photogrammetry, Hood lens cover)
+    * Gimbal (ROI test, Jello ? PID Power)
     * Compass (Mag quand Yaw rapide, ou changement de cap)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, impossible lancer Autotune, Loiter deconne wobble, PID defaults ? without autotune PID)
 
