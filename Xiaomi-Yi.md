@@ -9,14 +9,14 @@
   * [Red.Black] : DC +5V Input (Red = +5V Input, Black = GND)  
   * [Yellow.Black] : FPV Transceiver (Yellow = Signal, Black = GND)  
 
-**Scripts**  
+Scripts  
 
 SuperView Script (*Outdated*)  
 - Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2) 
 - AutoRec 10s : [AutoRec 10s Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/AutoRec_10s) 
-- **SuperView (Day/35Mbps/Flat) + AutoRec 10s** : [SU-Day-35-Flat_10s](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SU-Day-35-Flat_10s) 
+- SuperView (Day/35Mbps/Flat) + AutoRec 10s : [SU-Day-35-Flat_10s](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SU-Day-35-Flat_10s) 
 
-XIMODE
+**XIMODE**
 - Download and install "Custom 1.2.13 firmware 35 mbps"
 - Download and install XIMODE
 - Download and install Telnet on android
