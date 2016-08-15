@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * Xiaomi (Photogrammetry, Hood lens cover 3D Print, Focus new Lens HDMI)
-    * Gimbal (ROI test, Jello ?)
+    * Gimbal (ROI test, Jello ? IMU mousse)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, trop lent quand recule a cause poids devant)
     * Nav (impossible lancer Autotune, Loiter deconne wobble, Deactivate Logbitmask, Loiter ou AltHold stationnaire puis chute comme landing a cause chute tension ?, marche tres bien en Auto ou RTL, pas a cause des helices ni LED ou Gimbal alim)
