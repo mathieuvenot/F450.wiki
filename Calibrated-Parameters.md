@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Photogrammetry, Hood lens cover)
+    * Xiaomi (Photogrammetry, Hood lens cover 3D Print, Focus new Lens HDMI)
     * Gimbal (ROI test, Jello ?)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, impossible lancer Autotune cause THR_MID ?, Loiter deconne wobble, PID defaults, Deactivate Logbitmask)
