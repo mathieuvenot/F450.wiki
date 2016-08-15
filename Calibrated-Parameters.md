@@ -15,7 +15,7 @@
     * Xiaomi (Photogrammetry, Hood lens cover)
     * Gimbal (ROI test, Jello ?)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
-    * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, impossible lancer Autotune cause THR_MID ?, Loiter deconne wobble, PID defaults)
+    * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, impossible lancer Autotune cause THR_MID ?, Loiter deconne wobble, PID defaults, Deactivate Logbitmask)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
