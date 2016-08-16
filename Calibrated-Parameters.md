@@ -28,3 +28,5 @@
   * Compassmot `COMPASS_MOT` =
     * 16% (Toucy Maison, Gimbal, Old LED)  
     * 23% (Toucy Maison, Gimbal, New LED)
+  * Weight =
+    * 1.350g (Gimbal, Xiaomi, without Battery)
