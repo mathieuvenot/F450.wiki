@@ -26,4 +26,4 @@
     * -79X -28Y -43Z (Toucy Maison, Gimbal, New LED)
   * Compassmot `COMPASS_MOT` =
     * 16% (Toucy Maison, Gimbal, Old LED)  
-    * 25% (Toucy Maison, Gimbal, New LED)
+    * 23% (Toucy Maison, Gimbal, New LED)
