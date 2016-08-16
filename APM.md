@@ -126,6 +126,7 @@ Pick the following order for calibration process.
     * Et "Write Params" pour sauvegarder
     * AUX2 Off sur position (-) à gauche, On sur (+) à droite
     * Toujours Off avant decollage
+    * Tous les trim au neutre (0), meme Auto-Trim à 0 (AHRS_TRIM_X et AHRS_TRIM_Y = 0)
     * Decollage
     * Alt-Hold à 5 - 8 m du sol
     * Activer Auto-Tune (AUX2 On (+) a droite)
