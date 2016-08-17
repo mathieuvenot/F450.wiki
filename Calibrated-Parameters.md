@@ -13,10 +13,10 @@
 
   * ***To Do*** :
     * Xiaomi (Photogrammetry, Hood lens cover 3D Print, Focus new Lens HDMI, Lens correction script)
-    * Gimbal (Crazy need calib ?, ROI test, Jello ? Soft dampers)
+    * Gimbal (ROI test, Jello ? PID or Soft dampers)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, trop lent quand recule a cause poids devant)
-    * APM (Loiter deconne wobble, Deactivate Logbitmask, Loiter ou AltHold stationnaire puis chute comme landing a cause chute tension ?, Couvrir baro avec mousse verif, Vibration plate)
+    * APM (Loiter deconne wobble, Logbitmask ?, Loiter ou AltHold stationnaire puis chute comme landing a cause chute tension ?, Couvrir baro avec mousse verif, Vibration plate)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
