@@ -17,7 +17,7 @@
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, trop lent quand recule a cause poids devant)
-    * APM (Loiter deconne wobble et reaction lente si vitesse ou contre ordre direction, Reaction altitude correction trop lente, Logbitmask ?, Loiter ou AltHold stationnaire puis chute comme landing a cause chute tension ?, Couvrir baro avec mousse verif & Vibration plate)
+    * APM (Loiter deconne wobble et reaction lente si vitesse ou contre ordre direction, Reaction altitude correction trop lente, Logbitmask ?, Loiter ou AltHold stationnaire puis chute comme landing a cause chute tension ?, Couvrir baro avec mousse verif & Vibration plate, Accelerometer decalibrate INS_OFFSETxyz)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
