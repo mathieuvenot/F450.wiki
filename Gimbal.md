@@ -37,7 +37,7 @@
 5. Jello :
   * Set camera at 60fps
   * Balance propellers
-  * Upgrade The Gimbal Vibration Dampers
+  * Upgrade The Gimbal Vibration Dampers (insert foam ear plugs into the original damping balls)
   * Verifier serrage (vis, boulons, etc)
 
 **References**
