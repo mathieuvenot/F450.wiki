@@ -1,6 +1,14 @@
 #Diagnosis & Maintenance
 
 
+###Experiencing
+
+**Loiter**
+
+  * Toilet Bowl = Bad compass calibration
+  * Not stable = Bad accelerometer calibration and PID (Auto-Tune)
+
+
 ###Diagnosing
 
 **Terminal Tests**
