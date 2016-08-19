@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Photogrammetry, Hood lens cover, Focus new Lens HDMI, Lens correction script)
+    * Xiaomi (Photogrammetry, Focus new Lens HDMI, Lens correction script)
     * Gimbal (ROI test, Jello ? PID or Soft dampers)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, trop lent quand recule a cause poids devant)
