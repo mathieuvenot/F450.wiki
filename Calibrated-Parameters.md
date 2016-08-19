@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * Xiaomi (Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
-    * Gimbal (Pitch power 90°, ROI test, Jello ? PID or Soft dampers)
+    * Gimbal (Pitch power 90°, ROI test, Jello ? PID or earplugs dampers)
     * Compass (Mag quand Yaw rapide, ou changement de cap ?)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
     * AutoTune (Reponse trop violent couche le quad a la verticale et chute apres vitesse en arriere quand contre bascule en avant, trop lent quand recule a cause poids devant)
