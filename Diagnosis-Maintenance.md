@@ -5,7 +5,7 @@
 
 **Loiter**
 
-  * Toilet Bowl = Bad compass calibration
+  * Toilet Bowl = Bad compass calibration or magnetic interference (compassmot)
   * Not stable = Bad accelerometer calibration and PID (Auto-Tune)
 
 **AltHold**
