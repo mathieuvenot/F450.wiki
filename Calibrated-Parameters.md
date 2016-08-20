@@ -15,7 +15,7 @@
     * Xiaomi (Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
     * Gimbal (ROI test, Jello ? PID or earplugs dampers)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
-    * AutoTune (Reponse trop violente ?, Sans gimbal)
+    * AutoTune (Reponse trop violente ?, test PID)
     * APM (Loiter wobble et reaction lente si vitesse ou contre ordre direction, Altitude correction trop lente, Loiter ou AltHold stationnaire puis descente comme landing a cause chute tension ?, Couvrir baro avec mousse verif & Vibration plate)
 
   * Compass magnetic declination `COMPASS_DEC` =
