@@ -1,5 +1,7 @@
 #Parts
 
+Rotorbuild page : [F450 from CX20](http://rotorbuilds.com/build/973)
+
 ###APM
 
 * Telemetry Kit : http://www.ebay.fr/itm/3DR-Radio-Telemetry-Kit-433Mhz-Module-Open-source-for-APM-2-5-2-6-2-8-H-/381663535268?hash=item58dceb60a4:g:LVUAAOSwnNBXV~vv
