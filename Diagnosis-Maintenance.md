@@ -8,6 +8,12 @@
   * Toilet Bowl = Bad compass calibration
   * Not stable = Bad accelerometer calibration and PID (Auto-Tune)
 
+**AltHold**
+
+  * Descending : Copter slowly descends or climbs until the pilot retakes control in stabilize. Normally this is caused by not having the throttle stick in the mid position. This commonly happens when the pilot is switching into AltHold from a manual flight mode (like Stabilize) on a copter that does not hover at mid throttle.  
+Momentary altitude loss of 1m ~ 2m when the copter levels out after a high speed forward flight. This is caused by an aerodynamic effect which leads to a momentary low pressure bubble forming on the top of the copter where the flight controller is mounted which leads the altitude hold controller to believe it is climbing so it responds by descending.
+  * Close to ground : Altitude hold becomes erratic when the vehicle is close to the ground or during landing. This can be caused by the barometer being affected by pressure changes created by prop-wash.
+
 
 ###Diagnosing
 
