@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Set to 1080p 60fps, Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
+    * Xiaomi (Ximode set to 1080p 60fps & autorec ?, Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
     * Gimbal (ROI test, Jello earplugs dampers, Artefact sun props)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel to adjust, AHRS_TRIM to check)
