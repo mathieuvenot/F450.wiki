@@ -12,8 +12,8 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
-    * Gimbal (ROI test, Jello ? PID or earplugs dampers)
+    * Xiaomi (Set to 1080p 60fps, Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
+    * Gimbal (ROI test, Jello earplugs dampers, Artefact sun props)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel to adjust, AHRS_TRIM to check)
     * APM (Couvrir baro avec mousse verif & Vibration plate)
