@@ -24,6 +24,7 @@
   * Compass offsets `COMPASS_OFFSx` =
     * -34X -15Y -69Z (Toucy Maison, Gimbal, Old LED)
     * -79X -28Y -43Z (Toucy Maison, Gimbal, New LED)
+    * -  X -  Y -  Z (Toucy Champs Route, Gimbal, New LED)
   * Compassmot `COMPASS_MOT` =
     * 16% (Toucy Maison, Gimbal, Old LED)  
     * 23% (Toucy Maison, Gimbal, New LED)
