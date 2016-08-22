@@ -16,7 +16,7 @@
     * Gimbal (ROI test, Jello earplugs dampers, Artefact sun props)
     * Lipo (1000mAh for Gimbal & LED maybe RX)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel to adjust, AHRS_TRIM to check)
-    * APM (Save autotune profile with thr_mid set, Couvrir baro avec mousse verif & Vibration plate)
+    * APM (Couvrir baro avec mousse verif & Vibration plate)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
