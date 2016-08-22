@@ -131,6 +131,7 @@ Pick the following order for calibration process.
     * Decollage
     * Alt-Hold à 5 - 8 m du sol
     * Activer Auto-Tune (AUX2 On (+) a droite)
+    * Throttle et Direction bien centrés (si ne se lance pas, Throttle trop haut ou bas)
     * Le laisser faire, 2min environ, le ramener si derive
     * On atterrit avec l'AutoTune sur On si on veut enregistrer les nouveaux PID, sinon on atterrit en Off pour revenir aux anciens
     * Debrancher l'alim XT60 drone puis couper la RC
