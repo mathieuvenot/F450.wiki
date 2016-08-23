@@ -19,7 +19,7 @@
     * APM (Mousse baro verif, Vibration plate)
 
   * Compass magnetic declination `COMPASS_DEC` =
-    * +0°46' (Toucy Maison)  
+    * +0°46' (Toucy Maison)
   * Compass offsets `COMPASS_OFFSx` =
     * -77X -31Y -39Z (Toucy Champs Route, Gimbal, New LED)
   * Compassmot `COMPASS_MOT` =
