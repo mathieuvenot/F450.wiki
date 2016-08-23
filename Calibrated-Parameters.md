@@ -12,11 +12,11 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Photogrammetry, Lens protectors print, Focus new Lens HDMI, Lens correction)
+    * Xiaomi (Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
     * Gimbal (ROI test, Jello earplugs dampers, Artefact sun props)
-    * Lipo (1000mAh for Gimbal & LED maybe RX)
-    * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel to adjust)
-    * APM (Couvrir baro avec mousse verif & Vibration plate)
+    * Lipo (1000mAh for Gimbal & LED)
+    * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel)
+    * APM (Mousse baro verif, Vibration plate)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * +0°32' (Samois)  
