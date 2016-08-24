@@ -13,7 +13,7 @@
 
   * ***To Do*** :
     * Xiaomi (Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
-    * Gimbal (ROI test, Jello earplugs dampers, Vis mousse & Lens hood filter)
+    * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
     * Lipo (1000mAh for Gimbal & LED)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel)
     * APM (3.2.1 ?, Mousse baro verif, Vibration plate)
