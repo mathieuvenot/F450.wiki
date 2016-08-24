@@ -55,5 +55,5 @@
 - - - - -
 ***Not Ready***  
 
-(Pitch orientation auto target to ROI from Tower.  
-MP "Point Camera Here" don't work, but Servo command work if no Camera Gimbal settings.)  
+(Pitch orientation auto target to ROI.   
+MP "Point Camera Here" don't work, but Servo command work if no Camera Gimbal settings so RC8_FUNCTION = 0)  
