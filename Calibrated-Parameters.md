@@ -15,8 +15,7 @@
     * Xiaomi (Text saturation HSV AWB, Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
     * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
     * Lipo (1000mAh for Gimbal & LED ?)
-    * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel)
-    * APM (3.2.1 ?, Save parameters AutoTune ThrMid R/Prate Taccel, Mousse baro verif, Vibration plate ?)
+    * APM (3.2.1 ?, Altitude error, ThrMid & R/P rate & T accel test, Mousse baro verif, Vibration plate ?)
     * Repo (Delete Outdated folder in Xiaomi-Yi)
 
   * Compass magnetic declination `COMPASS_DEC` =
