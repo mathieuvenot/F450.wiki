@@ -17,6 +17,7 @@
     * Lipo (1000mAh for Gimbal & LED ?)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel)
     * APM (3.2.1 ?, Save parameters AutoTune ThrMid R/Prate Taccel, Mousse baro verif, Vibration plate ?)
+    * Repo (Delete Outdated folder in Xiaomi-Yi)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * 0°46' (Toucy Maison)
