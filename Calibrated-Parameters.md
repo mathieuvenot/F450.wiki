@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Text saturation HSV AWB, Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
+    * Xiaomi (Test saturation HSV AWB, Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
     * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
     * Lipo (1000mAh for Gimbal & LED ?)
     * APM (3.2.1 ?, Altitude error, ThrMid & R/P rate & T accel test, Mousse baro verif, Vibration plate ?)
