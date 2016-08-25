@@ -15,7 +15,7 @@
     - Download and install "Custom 1.2.13 firmware 35 mbps"
     - Download and install XIMODE
     - Download and install Telnet on android
-    - Copy the scripts on the Xiaomi SDCard and the autoexec
+    - Copy the [Scripts](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SDCARD/SCRIPTS) on the Xiaomi SDCard and the [autoexec.ash](https://github.com/mathieuvenot/F450/blob/master/Xiaomi-Yi/SDCARD/autoexec.ash) file
     - It will start Autorecording at 1080p60fps with Sharpness script, for Timelapse turn on Wifi and select it from Xiaomi App (remember to choose 2s or more for AE, 0.5s and 1s disable AE)
 
 
