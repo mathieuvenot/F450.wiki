@@ -16,7 +16,6 @@
     * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
     * Lipo (1000mAh for Gimbal & LED ?)
     * APM (3.2.1 ?, Altitude error, ThrMid & R/P rate & T accel test, Mousse baro verif, Vibration plate ?)
-    * Repo (Delete Outdated folder in Xiaomi-Yi)
 
   * Compass magnetic declination `COMPASS_DEC` =
     * 0°46' (Toucy Maison)
