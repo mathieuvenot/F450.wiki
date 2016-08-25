@@ -11,15 +11,12 @@
 
 **Scripts**  
 
-  * SuperView Script (*Outdated*)  
-    - Waffle 8.2 : [Waffle 8.2 Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/WaffleV8.2) 
-    - AutoRec 10s : [AutoRec 10s Folder](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/AutoRec_10s) 
-    - SuperView (Day/35Mbps/Flat) + AutoRec 10s : [SU-Day-35-Flat_10s](https://github.com/mathieuvenot/F450/tree/master/Xiaomi-Yi/SU-Day-35-Flat_10s) 
-
   * **XIMODE**
     - Download and install "Custom 1.2.13 firmware 35 mbps"
     - Download and install XIMODE
     - Download and install Telnet on android
+    - Copy the scripts on the Xiaomi SDCard and the autoexec
+    - It will start Autorecording at 1080p60fps with Sharpness script, for Timelapse turn on Wifi and select it from Xiaomi App (remember to choose 2s or more for AE, 0.5s and 1s disable AE)
 
 
 **Settings**
