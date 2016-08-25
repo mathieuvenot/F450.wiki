@@ -12,7 +12,7 @@
 **Notes**
 
   * ***To Do*** :
-    * Xiaomi (Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
+    * Xiaomi (Text saturation HSV AWB, Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
     * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
     * Lipo (1000mAh for Gimbal & LED ?)
     * AutoTune (Reponse trop violente ?, 625 < THR_MID < 750, Roll/Pitch rate control & Throttle accel)
