@@ -2,7 +2,6 @@
 
 ###Compilation
 
-- Manual PDF : [building-ardupilot-with-arduino-windows]()
 - ArduPilot Wiki : http://ardupilot.org/dev/docs/building-ardupilot-with-arduino-windows.html
 
 - ArduPilot Official Repo : https://github.com/ArduPilot/ardupilot/tree/ArduCopter-3.2.1
