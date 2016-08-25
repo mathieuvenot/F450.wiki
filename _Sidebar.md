@@ -2,6 +2,7 @@
   * [[APM|APM]]
     * [[Calibrated Parameters|Calibrated-Parameters]]
     * [[Diagnosis Maintenance|Diagnosis-Maintenance]]
+    * [[Custom Firmware|Custom-Firmware]]
   * [[Telemetry Power-Module|Telemetry-PowerModule]]  
   * [[FPV|FPV]]
   * [[Gimbal|Gimbal]]
