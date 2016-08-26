@@ -69,9 +69,3 @@ volt" : Amp / Volt = Valeur initiale x (valeur mesurée / valeur indiquée)
 2. Links :
 
   * Power Module Install : https://quadcopter-robotics.blogspot.fr/2015/09/apm-power-module-install.html  
-
-
-- - - - -
-***Not Ready***  
-
-()  
