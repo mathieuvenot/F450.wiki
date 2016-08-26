@@ -20,6 +20,7 @@
 - Aller dans Initial Setup, Install firmware
 - Cliquer sur Load Custom Firmware et choisir celui que l'on a téléchargé
 - Laisser le firmware s'installer jusqu'à la fin (1 étape chargement, 1 étape vérification)
+  * If you get a verification error.. don't unplug it just click on the quad icon and load version 3.2.1 or 3.1.5 you can some times save the brick
 - Cliquer sur CONNECT
 - Aller dans Config Tuning - Full Parameter List
 - Réinstaller dans le quad (Load from file - Write Params) ses paramètres sauvegardés
