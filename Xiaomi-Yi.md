@@ -52,5 +52,3 @@ XIMODE
   * SuperView Script : http://fpvlab.com/forums/showthread.php?45118-Xiaomi-Yi-SuperView-Mod-(-more!)
   * XIMODE : https://xs-sol.com/ximode-xiaomi-yi-modes-superview-protune/
     * Custom 1.2.13 firmware 35 mbps : https://dashcamtalk.com/forum/threads/xiaomi-yi-custom-firmware-with-lastest-revision.13557/   
-  
-- - - - -
