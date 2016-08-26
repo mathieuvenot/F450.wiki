@@ -7,6 +7,24 @@
 - ArduPilot CX20 Repo : https://github.com/funtastix/ardupilot/tree/ArduCopter-3.2.1
 - ArduPilot Standard Repo : https://github.com/ArduPilot/ardupilot/tree/ArduCopter-3.2.1
 
+###Flash
+
+- VEILLER A CE QUE LE CABLE RESTE CONNECTE TOUT AU LONG DE LA MISE A JOUR !
+
+- Télécharger le firmware (fichier xxxxxxx.hex)
+- Connecter le quad avec le câble et lancer Mission Planer
+- Cliquer sur CONNECT
+- Aller dans Config Tuning - Full Parameter List
+- Faire une sauvegarde (Save to file) des paramètres dans un fichier
+- Cliquer sur DISCONNECT
+- Aller dans Initial Setup, Install firmware
+- Cliquer sur Load Custom Firmware et choisir celui que l'on a téléchargé
+- Laisser le firmware s'installer jusqu'à la fin (1 étape chargement, 1 étape vérification)
+- Cliquer sur CONNECT
+- Aller dans Config Tuning - Full Parameter List
+- Réinstaller dans le quad (Load from file - Write Params) ses paramètres sauvegardés
+- Vérifier ses paramètres qui doivent être inchangés
+
 
 **Notes**
 
