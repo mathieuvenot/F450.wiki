@@ -6,13 +6,11 @@ Rotorbuild page : [F450 from CX20](http://rotorbuilds.com/build/973)
 
 * Telemetry Kit : http://www.ebay.fr/itm/3DR-Radio-Telemetry-Kit-433Mhz-Module-Open-source-for-APM-2-5-2-6-2-8-H-/381663535268?hash=item58dceb60a4:g:LVUAAOSwnNBXV~vv
 * GPS + Compass M8N : http://www.ebay.fr/itm/Ublox-NEO-6M-M8N-High-Precision-GPS-Module-Built-in-Compass-for-APM-Flight-RC-JS-/182163380358?var=&hash=item2a69c89886:m:mnOpbeNBXZrbg36xzVImhrA
-* FlySky FS i6 Radio RC : http://www.ebay.fr/itm/Flysky-FS-i6-AFHDS-2A-2-4GHz-6CH-Radio-System-Transmitter-FS-iA6-6CH-Receiver-FT-/121926675453?hash=item1c63656bfd:g:UoEAAOSwyjBW6anL
 
 
 ###Battery
 
 * Multistar 5200mAh 3S : http://www.ebay.fr/itm/RC-Multistar-High-Capacity-3S-5200mAh-Multi-Rotor-Lipo-Pack-/252175417355?hash=item3ab6d3800b:g:5h0AAOSwZVhWTC5j
-* Multistar 5200mAh 4S : http://www.ebay.fr/itm/RC-Multistar-High-Capacity-4S-5200mAh-Multi-Rotor-Lipo-Pack-/252175417082?hash=item3ab6d37efa:g:g04AAOSwEgVWTC6E
 
 
 ###Camera
@@ -20,8 +18,6 @@ Rotorbuild page : [F450 from CX20](http://rotorbuilds.com/build/973)
 * Xiaomi Yi FPV & Power cable : http://www.ebay.fr/itm/FPV-USB-to-AV-Cable-Video-Output-TX-Cable-Line-For-Yi-Cam-XiaoMi-Yi-Sport-Camera-/222098521786?hash=item33b61a7eba:g:dtwAAOSw1DtXHx4H
 * Vibration dampening rubber x5 : http://www.ebay.fr/itm/5pcs-20mm-Dual-head-Vibration-Dampening-Rubber-Balls-DJI-Phantom-Gimbal-/151906267671?hash=item235e51b217:g:6MAAAOSwf-VWYvrn
 * Gimbal 2D : http://www.ebay.fr/itm/FPV-Quadcopter-2-2-Brushless-PTZ-Camera-Gimbal-Controller-for-DJI-Phantom-GoPro-/252420298606?hash=item3ac56c176e:g:WFAAAOSwF0NXLbrk
-* Gimbal 3D : http://www.ebay.fr/itm/HAKRC-Storm32-3-Axis-Brushless-Gimbal-Lightweight-Gopro3-Gopro4-FPV-Fittings-/231989288308?hash=item3603a39d74:g:3D4AAOSwzJ5Xa5KL
-* Xiaomi Yi Dashcam : http://www.ebay.fr/itm/Xiaomi-Yi-Smart-Vehicule-Car-Traveling-Data-Recorder-Camera-Video-WIFI-Gris-X2X1-/121990175759?hash=item1c672e5c0f:g:mKUAAOSwH71XOsK1
 * Xiaomi Yi Classic : http://www.ebay.fr/itm/Xiaomi-Yi-WIFI-HD-Sports-Camera-16MP-1080P-Mini-Camcorder-DV-Bluetooth-Video-40M-/272212821611?hash=item3f6126066b:g:gkMAAOSwLmVXENDX
 
 
@@ -47,11 +43,4 @@ Rotorbuild page : [F450 from CX20](http://rotorbuilds.com/build/973)
 
 ###3D Print files
 
-**[Guards](https://github.com/mathieuvenot/F450/tree/master/3D-Print/Guards)**
-
-- [DJI F450/F550 Prop Guard for 8" to 10" Props](https://github.com/mathieuvenot/F450/blob/master/3D-Print/Guards/F450_Prop_GuardB.stl) - (https://www.thingiverse.com/thing:538607)  
-
-
-**[Holders](https://github.com/mathieuvenot/F450/tree/master/3D-Print/Holders)**
-
-- [GPS-Compass-LED Holder](https://github.com/mathieuvenot/F450/blob/master/3D-Print/Holders/f450_GPSHolder%20(repaired).stl)   
+[3D Print folder](https://github.com/mathieuvenot/F450/tree/master/3D-Print/)
