@@ -51,9 +51,3 @@
   * SimpleBGC 2.2b2 : http://www.basecamelectronics.com/downloads/8bit/
   * Improve accuracy Basecam 8bit : https://www.youtube.com/watch?v=hii5YAncazc
   * Controlling external devices : http://www.rcgroups.com/forums/showthread.php?t=2333925
-  
-- - - - -
-***Not Ready***  
-
-(Pitch orientation auto target to ROI.   
-MP "Point Camera Here" don't work, but Servo command work if no Camera Gimbal settings so RC8_FUNCTION = 0)  
