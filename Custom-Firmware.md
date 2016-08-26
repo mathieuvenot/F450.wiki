@@ -32,3 +32,4 @@
 - Telemetry Custom : http://discuss.ardupilot.org/t/telemetry-radio-and-cherson-cx-20-apm-3-1-5/3540/5
 - CX20 Sonar : https://www.youtube.com/watch?v=Fu89L8fJt-w
 - CX20 Param after upload : https://quadcopter-robotics.blogspot.fr/2015/05/upgrading-firmware-to-315-cheerson.html
+- ArduPilot changelog : https://github.com/ArduPilot/ardupilot/blob/master/ArduCopter/ReleaseNotes.txt
