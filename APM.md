@@ -19,8 +19,8 @@
 
 **Firmware**
 
-  * CX20 Factory 3.1.2 Custom (for Telemetry) : [CX20_Factory_3.1.2_Custom.hex](https://github.com/mathieuvenot/F450/blob/master/APM/Firmware/cx20%20factory%203.1.2%20MissionPlanner.hex.zip)
-  * How to update / reflash firmware : https://www.youtube.com/watch?v=USD_9SpUgfg
+  * See the [[Custom Firmware page|Custom-Firmware]]
+
 
 **Setup**
 
@@ -67,7 +67,7 @@ Pick the following order for calibration process.
 
   * Telemetry & Power Module : See the [[Telemetry & Power Module|Telemetry-PowerModule]] Module page
 
-  * Compassmot :  https://www.youtube.com/watch?v=0vZoPZjqMI4
+  * Compassmot (FW 3.1.2) :  https://www.youtube.com/watch?v=0vZoPZjqMI4
     - Be sure to have a Power Module installed and calibrated (need current monitor)
     - Disconnect your props, flip them over and rotate them one position around the frame
     - Secure the copter
@@ -94,7 +94,7 @@ Pick the following order for calibration process.
     * AUX1 then AUX2 calibration by turning them on side to side then center (0)
     * Finish calibration by switching SWB to 0 (up)
 
-  * Compass : https://www.youtube.com/watch?v=51GJJhqt8Bg
+  * Compass (FW 3.1.2) : https://www.youtube.com/watch?v=51GJJhqt8Bg
     * (3 à 5mn de vol en mode Manuel/Stabilize (SWB sur 0, SWA sur 0) = Auto calibration compas)
     * SWB et SWA sur 0 (up)
     * Brancher alim XT60 drone et RC en meme temps, avec Stick directionnel en bas à droite
@@ -142,6 +142,11 @@ Pick the following order for calibration process.
 
 -
 ###Settings
+
+**Parameters Files**
+
+  * See the [[Calibrated Parameters page|Calibrated-Parameters]]
+
 
 **Failsafe**
   * Low battery = 10.5
