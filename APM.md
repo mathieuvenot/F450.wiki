@@ -147,31 +147,6 @@ Pick the following order for calibration process.
 
   * See the [[Calibrated Parameters page|Calibrated-Parameters]]
 
-
-**Failsafe**
-  * Low battery = 10.5
-  * Reserved mAh = 540
-
-**Angle Max**
-  * `ANGLE_MAX` = 2200 | 3000 (CX20 Default | Max) or 3500 | 4500 (F450 Default | Max)
-  * Applied to all modes except Loiter
-
-**Loiter**
-  * WPNav : Loiter Speed = 500 | 1000 (CX20 Default | Max)
-  * `WP_YAW_BEHAVIOR` = 1 (Target the next waypoint)
-
-**Circle**
-  * Panoramic : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 0 (m)
-  * Traveling : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 5 | 20 (m)
-  * Alt-Hold on axis of panoramic or circle circumference, then launch circle mode, throttle active
-
-**Land**
-  * `LAND_SPEED` = 50 | 65 (CX20 Default | Max) in Cm/s
-
-**Throttle**
-  * `THR_MID` = 500 | ? (CX20 Default | ?) in % of Throttle
-
-
 -
 **References**
 
