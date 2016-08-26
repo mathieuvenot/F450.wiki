@@ -8,8 +8,8 @@
 
  * [[APM|APM]]  (APM configuration, calibration and settings)
     * [[Calibrated Parameters|Calibrated-Parameters]] (Calibrated values for known world position)
-    * [[Diagnosis Maintenance|Diagnosis-Maintenance]] (Diagnosing tlogs and maintenance parts)
     * [[Custom Firmware|Custom-Firmware]] (Compile and flash custom firmware)
+    * [[Diagnosis Maintenance|Diagnosis-Maintenance]] (Diagnosing tlogs and maintenance parts)
 
   * [[Telemetry Power-Module|Telemetry-PowerModule]]  (3DR Telemetry & Power Module setup)  
 
