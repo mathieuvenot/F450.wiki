@@ -47,3 +47,16 @@
     * 23% (Toucy Maison, Gimbal, New LED)
   * Weight =
     * 1.350g (Gimbal, Xiaomi, without Battery)
+
+-
+**References**
+
+1. Links :
+  * CX20 Tutoriel : http://multi-rotor-fans-club.com/viewtopic.php?f=40&t=15057  
+  * APM Settings for F450 : https://airhigh.wordpress.com/2014/11/06/apm-parameter-settings-for-f450-quadcopter/
+  * ArduCopter documentation : http://ardupilot.org/copter/index.html
+  
+- - - - -
+***Not Ready***  
+
+()
