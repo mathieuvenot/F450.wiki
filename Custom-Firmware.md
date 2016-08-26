@@ -4,8 +4,8 @@
 
 - ArduPilot Wiki : http://ardupilot.org/dev/docs/building-ardupilot-with-arduino-windows.html
 
-- ArduPilot Official Repo : https://github.com/ArduPilot/ardupilot/tree/ArduCopter-3.2.1
 - ArduPilot CX20 Repo : https://github.com/funtastix/ardupilot/tree/ArduCopter-3.2.1
+- ArduPilot Standard Repo : https://github.com/ArduPilot/ardupilot/tree/ArduCopter-3.2.1
 
 
 **Notes**
