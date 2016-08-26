@@ -54,7 +54,3 @@ XIMODE
     * Custom 1.2.13 firmware 35 mbps : https://dashcamtalk.com/forum/threads/xiaomi-yi-custom-firmware-with-lastest-revision.13557/   
   
 - - - - -
-***Not Ready***  
-
-(Photogrammetry Lens Correction)  
-(Power Xiaomi Yi from +5V wire with UBEC)
