@@ -156,7 +156,6 @@ Pick the following order for calibration process.
   * Guide to build a F450 quadcopter : http://www.garagedrones.com/?p=9
   * ArduPilot FC Initial Setup : http://www.garagedrones.com/?p=76
   * CX20 ESC Calibration : http://www.multi-rotor-fans-club.com/viewtopic.php?f=40&t=17298
-  * APM Settings for F450 : https://airhigh.wordpress.com/2014/11/06/apm-parameter-settings-for-f450-quadcopter/
   * ArduCopter documentation : http://ardupilot.org/copter/index.html
   
 - - - - -
