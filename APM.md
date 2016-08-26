@@ -157,8 +157,3 @@ Pick the following order for calibration process.
   * ArduPilot FC Initial Setup : http://www.garagedrones.com/?p=76
   * CX20 ESC Calibration : http://www.multi-rotor-fans-club.com/viewtopic.php?f=40&t=17298
   * ArduCopter documentation : http://ardupilot.org/copter/index.html
-  
-- - - - -
-***Not Ready***  
-
-()
