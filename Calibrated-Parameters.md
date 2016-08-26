@@ -57,4 +57,4 @@
 * Gimbal (ROI test, Jello, Vis mousse & Lens hood filter)
 * Lipo (1000mAh for Gimbal & LED ?)
 * APM (3.2.1 custom ?, Altitude error, Throttle dead, Yaw turn drift, ThrMid & R/P rate & T accel test, Mousse baro verif, Vibration plate ?)
-* Wiki (Parts page to update)
+* Wiki (Parameters, Firmware & Parts pages to update)
