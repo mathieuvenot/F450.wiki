@@ -5,7 +5,29 @@
 * Toucy Full Setup : 
   * [ToucyFull_2016-08-x]()
 
-###Compass
+###Full parameters list
+
+**Failsafe**
+  * Low battery = 10.5
+  * Reserved mAh = 0 | 540 (Disabled | Min)
+
+**Angle Max**
+  * `ANGLE_MAX` = 2200 | 3000 (CX20 Default | Max) or 3500 | 4500 (F450 Default | Max)
+  * Applied to all modes except Loiter
+
+**Loiter**
+  * WPNav : Loiter Speed = 500 | 1000 (CX20 Default | Max)
+  * `WP_YAW_BEHAVIOR` = 0 | 1 (Don't change yaw | Target the next waypoint)
+
+**Circle**
+  * Panoramic : `CIRCLE_RATE` = 6 (sens horaire, 1 minute par tour) or -6 (sens antihoraire, 1 min p. t.) & `CIRCLE_RADIUS ` = 0 (m)
+  * Alt-Hold on panoramic axis, then launch circle mode, throttle for altitude
+
+**Land**
+  * `LAND_SPEED` = 50 | 60 (CX20 Default | Max) in Cm/s
+
+**Throttle**
+  * `THR_MID` = 500 | 650 (CX20 Default | F450 Gimbal ?) in %*10 of Throttle
 
 
 -
