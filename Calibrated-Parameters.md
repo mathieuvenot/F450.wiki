@@ -56,4 +56,4 @@
 * Xiaomi (Test saturation HSV AWB, Photogrammetry Lens correction, Lens protectors print, Focus HDMI)
 * Gimbal (3.2.1 ROI test, Vis mousse & Lens hood filter)
 * Lipo (1000mAh for Gimbal & LED ?)
-* APM (3.2.1 custom ?, Altitude error, Throttle dead, Yaw turn drift, ThrMid & R/P rate & T accel test, Mousse baro verif, Vibration plate ?)
+* APM (3.2.1 custom ?, Altitude error, Throttle dead, Yaw turn drift, ThrMid & R/P rate & T accel test, Mousse baro verif, Sonar, Vibration plate ?)
