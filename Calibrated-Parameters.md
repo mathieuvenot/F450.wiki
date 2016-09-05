@@ -57,3 +57,4 @@
 * Gimbal (3.2.1 ROI test, Vis mousse rondelles & Lens hood filter)
 * Lipo (1000mAh for Gimbal & LED ?)
 * APM (3.2.1 custom ?, Altitude error, Throttle dead, Yaw turn drift, ThrMid & R/P rate & T accel test, Mousse baro verif, Sonar, Vibration plate ?)
+* Doc : http://ardupilot.org/copter/docs (Advanced configuration)
